@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071b2e">
+<title>Football AI Pro</title>
+<style>
+:root{--bg:#071522;--panel:#10263a;--panel2:#15334a;--line:#25465e;--text:#eef7ff;--muted:#a9bfd0;--green:#39d98a;--gold:#ffd166;--red:#ff7777}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#061321,#0b2438);color:var(--text);font:15px system-ui,-apple-system,"Noto Sans Bengali",sans-serif}
+header{padding:22px 16px 18px;background:#081a2a;border-bottom:1px solid var(--line)}.wrap{max-width:950px;margin:auto;padding:0 14px}
+.brand{display:flex;align-items:center;gap:12px}.ball{font-size:34px}.brand h1{font-size:23px;margin:0}.brand p{margin:3px 0 0;color:var(--muted);font-size:13px}
+main{padding:18px 0 40px}.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:16px;margin:0 0 15px;box-shadow:0 8px 24px #0002}
+h2{font-size:18px;margin:0 0 12px}.hint{color:var(--muted);font-size:13px;line-height:1.6}
+label{display:block;color:#c8d8e5;font-size:13px;margin:10px 0 5px}
+input,select{width:100%;background:#081b2b;color:var(--text);border:1px solid #31536b;border-radius:9px;padding:11px;font:inherit;min-width:0}
+button{border:0;border-radius:10px;padding:11px 15px;background:var(--green);color:#062316;font-weight:750;font:inherit;cursor:pointer;margin-top:12px}
+button.secondary{background:#24465e;color:var(--text)}button:disabled{opacity:.5}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.row>*{flex:1}
+.status{padding:10px;border-radius:9px;background:#0a1c2c;color:var(--muted);font-size:13px;margin-top:10px;white-space:pre-wrap}
+.match{padding:12px;border:1px solid var(--line);border-radius:10px;margin-top:9px;background:#0b2031}
+.match strong{display:block}.match small{color:var(--muted)}.match button{margin-top:8px;padding:8px 11px}
+.result{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}.metric{background:#0a1d2d;border:1px solid var(--line);border-radius:10px;padding:12px;text-align:center}.metric b{font-size:21px;display:block;color:var(--green)}.metric span{font-size:12px;color:var(--muted)}
+.bar{height:9px;border-radius:9px;background:#294457;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--green)}
+footer{color:var(--muted);font-size:12px;line-height:1.6;padding:8px 2px}
+@media(max-width:560px){.grid,.three{grid-template-columns:1fr 1fr}.result{grid-template-columns:1fr 1fr}.brand h1{font-size:20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap brand"><div class="ball">⚽</div><div><h1>Football AI Pro</h1><p>ম্যাচ তথ্য • দল তুলনা • সম্ভাব্য ফলাফল</p></div></div></header>
+<main class="wrap">
+<section class="card">
+<h2>১. ম্যাচের তথ্য আনুন (ঐচ্ছিক)</h2>
+<p class="hint">API-FOOTBALL-এর API key থাকলে নির্দিষ্ট দিনের ফিক্সচার লোড করতে পারবেন। Key ছাড়া নিচে হাতে তথ্য দিয়েও বিশ্লেষণ করা যাবে।</p>
+<label>API-FOOTBALL API Key</label><input id="apiKey" type="password" placeholder="আপনার API key এখানে দিন">
+<div class="row"><button id="saveKey">Key সংরক্ষণ</button><button class="secondary" id="loadMatches">ম্যাচ লোড করুন</button></div>
+<label>ম্যাচের তারিখ</label><input id="matchDate" type="date">
+<div id="apiStatus" class="status">API key না থাকলে ম্যানুয়াল বিশ্লেষণ ব্যবহার করুন।</div>
+<div id="matches"></div>
+</section>
+<section class="card">
+<h2>২. দুই দলের তথ্য লিখুন</h2>
+<div class="grid">
+<div><label>Home Team</label><input id="home" placeholder="যেমন: Arsenal"></div>
+<div><label>Away Team</label><input id="away" placeholder="যেমন: Chelsea"></div>
+</div>
+<p class="hint">সাম্প্রতিক ৫ ম্যাচে জয়/ড্র/হার, গোল ও লিগ অবস্থান দিন। তথ্য না জানলে ০ রাখুন।</p>
+<div class="grid">
+<div><label>Home League Position</label><input id="hp" type="number" min="1" placeholder="যেমন 3"></div>
+<div><label>Away League Position</label><input id="ap" type="number" min="1" placeholder="যেমন 8"></div>
+<div><label>Home: শেষ ৫ ম্যাচে জয়</label><input id="hw" type="number" min="0" max="5" value="0"></div>
+<div><label>Away: শেষ ৫ ম্যাচে জয়</label><input id="aw" type="number" min="0" max="5" value="0"></div>
+<div><label>Home: শেষ ৫ ম্যাচে গোল</label><input id="hg" type="number" min="0" value="0"></div>
+<div><label>Away: শেষ ৫ ম্যাচে গোল</label><input id="ag" type="number" min="0" value="0"></div>
+<div><label>Home: শেষ ৫ ম্যাচে গোল হজম</label><input id="hc" type="number" min="0" value="0"></div>
+<div><label>Away: শেষ ৫ ম্যাচে গোল হজম</label><input id="ac" type="number" min="0" value="0"></div>
+</div>
+<button id="analyze">ম্যাচ বিশ্লেষণ করুন</button>
+<div id="analysisStatus" class="status">দলের তথ্য পূরণ করে বিশ্লেষণ চাপুন।</div>
+<div id="output"></div>
+</section>
+<footer>গুরুত্বপূর্ণ: এটি পরিসংখ্যানভিত্তিক আনুমানিক সহায়ক টুল—নিশ্চিত ফল বা ৮০/৯০% জয়ের গ্যারান্টি নয়। API key এই ব্রাউজারের local storage-এ রাখা হয়; নিজের ব্যক্তিগত ডিভাইস ছাড়া সংরক্ষণ করবেন না। API ব্যবহারে সংশ্লিষ্ট সেবার সীমা ও শর্ত প্রযোজ্য।</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const today=new Date(); $('matchDate').value=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+$('apiKey').value=localStorage.getItem('fpro_api_key')||'';
+$('saveKey').onclick=()=>{localStorage.setItem('fpro_api_key',$('apiKey').value.trim());$('apiStatus').textContent='এই ব্রাউজারে API key সংরক্ষিত হয়েছে।';};
+$('loadMatches').onclick=async()=>{
+ const key=$('apiKey').value.trim(); const date=$('matchDate').value;
+ if(!key){$('apiStatus').textContent='আগে API-FOOTBALL API key দিন। Key ছাড়া ম্যাচ লোড করা যাবে না।';return;}
+ if(!date){$('apiStatus').textContent='তারিখ নির্বাচন করুন।';return;}
+ $('apiStatus').textContent='ম্যাচ খোঁজা হচ্ছে...';$('matches').innerHTML='';
+ try{
+  const r=await fetch('https://v3.football.api-sports.io/fixtures?date='+encodeURIComponent(date),{headers:{'x-apisports-key':key}});
+  const j=await r.json();
+  if(!r.ok||j.errors&&Object.keys(j.errors).length){throw new Error(JSON.stringify(j.errors||j.message||r.status));}
+  const list=j.response||[];
+  if(!list.length){$('apiStatus').textContent='এই তারিখে কোনো ম্যাচ পাওয়া যায়নি (অথবা API plan-এ তথ্য সীমিত)।';return;}
+  $('apiStatus').textContent='মোট '+list.length+'টি ম্যাচ পাওয়া গেছে। কোনো ম্যাচ বেছে নিন:';
+  $('matches').innerHTML=list.slice(0,60).map((m,i)=>`<div class="match"><strong>${esc(m.teams.home.name)} বনাম ${esc(m.teams.away.name)}</strong><small>${esc(m.league.name)} • ${esc(m.fixture.date||'')}</small><br><button class="secondary" data-i="${i}">এই ম্যাচ নির্বাচন</button></div>`).join('');
+  $('matches').querySelectorAll('button').forEach(b=>b.onclick=()=>{const m=list[+b.dataset.i];$('home').value=m.teams.home.name;$('away').value=m.teams.away.name;$('analysisStatus').textContent='ম্যাচ নির্বাচন হয়েছে। আরও পরিসংখ্যান লিখে বিশ্লেষণ করুন।';$('output').innerHTML='';window.scrollTo({top:$('home').getBoundingClientRect().top+scrollY-100,behavior:'smooth'});});
+ }catch(e){$('apiStatus').textContent='লোড করা যায়নি: '+e.message+'. API key/ইন্টারনেট/সেবার সীমা পরীক্ষা করুন।';}
+};
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function num(id){return Math.max(0,Number($(id).value)||0)}
+$('analyze').onclick=()=>{
+ const h=$('home').value.trim()||'Home Team',a=$('away').value.trim()||'Away Team';
+ const hp=num('hp'),ap=num('ap'),hw=Math.min(5,num('hw')),aw=Math.min(5,num('aw')),hg=num('hg'),ag=num('ag'),hc=num('hc'),ac=num('ac');
+ // Transparent heuristic score, not a calibrated probability model.
+ let hs=hw*3+hg*0.55-hc*0.25+(hp?Math.max(0,21-hp)*0.12:0)+1.2;
+ let as=aw*3+ag*0.55-ac*0.25+(ap?Math.max(0,21-ap)*0.12:0);
+ const total=Math.max(1,hs+as);let ph=Math.round(hs/total*78+11),pa=Math.round(as/total*78+11),pd=100-ph-pa;
+ if(pd<8){ph-=Math.ceil((8-pd)/2);pa-=Math.floor((8-pd)/2);pd=8;}
+ const max=Math.max(ph,pa,pd),pick=max===pd?'ড্র':max===ph?h:a;
+ let conf=max>=58?'তুলনামূলকভাবে এগিয়ে':max>=45?'সামান্য এগিয়ে':'খুব কাছাকাছি / অনিশ্চিত';
+ const expectedH=Math.max(.2,Math.min(3,(hg/5+ac/5)/2+0.25));
+ const expectedA=Math.max(.2,Math.min(3,(ag/5+hc/5)/2));
+ const sh=Math.round(expectedH),sa=Math.round(expectedA);
+ const score1=`${sh}-${sa}`,score2=`${Math.max(0,sh-1)}-${sa}`;
+ $('analysisStatus').textContent='বিশ্লেষণ সম্পন্ন। এটি সাধারণ ইনপুট-ভিত্তিক আনুমানিক হিসাব; পূর্ণাঙ্গ মডেল নয়।';
+ $('output').innerHTML=`<div class="result"><div class="metric"><b>${ph}%</b><span>${esc(h)} জয়ের আনুমানিক সম্ভাবনা</span></div><div class="metric"><b>${pd}%</b><span>ড্র</span></div><div class="metric"><b>${pa}%</b><span>${esc(a)} জয়ের আনুমানিক সম্ভাবনা</span></div></div>
+ <div class="match"><strong>সম্ভাব্য এগিয়ে: ${esc(pick)}</strong><small>${conf} — নিশ্চিত নয়।</small>
+ <p>সম্ভাব্য পূর্ণ সময়ের স্কোর: <b>${score1}</b> অথবা <b>${score2}</b></p>
+ <p>সম্ভাব্য হাফ টাইম: <b>0-0</b> বা <b>1-0 / 0-1</b> (খেলার ধরন অনুযায়ী)</p>
+ <p>Home strength</p><div class="bar"><i style="width:${ph}%"></i></div><p>Away strength</p><div class="bar"><i style="width:${pa}%"></i></div></div>
+ <p class="hint">হিসাবের ভিত্তি: শেষ ৫ ম্যাচের জয়, গোল, গোল হজম এবং লিগ অবস্থান। লিগ অবস্থানের ছোট নম্বর সাধারণত ভালো অবস্থান বোঝায়। ইনজুরি, একাদশ, মাঠ, বিশ্রাম, প্রতিপক্ষের মান ও লাইভ পরিস্থিতি এতে ধরা হয়নি। শতাংশগুলো প্রকৃত/যাচাইকৃত betting probability নয়।</p>`;
+};
+</script>
+</body></html>
