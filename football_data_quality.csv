@@ -1,0 +1,788 @@
+﻿metric,value,detail,source_url
+Coverage scope,"Partial, not worldwide complete",Two fixture indexes and ScanGoal directory plus previously saved TheFishy standings. No source is a census; data are snapshots.,https://scangoal.com/leagues
+ScanGoal directory competition pages,536,0 failed; 194 yielded tables; absence of a table does not mean a competition has none.,https://scangoal.com/leagues
+Standing rows,6231,2086 rows have no labelled season; sources are separate snapshots and may overlap; standings not guaranteed current or complete.,
+Fixture date,2026-12-31,"Bangladesh UTC+06. Includes past, live, upcoming and postponed/cancelled if found; kickoff and status may change.",https://scangoal.com/day/2026-12-31
+Fixture records,106,74 connected to same-table positions; 32 lack a comparable table. Ambiguous duplicates can remain.,
+Historical rates,46,"Fixtures with all four rates; 60 have missing rates or kickoff elapsed. League-wide base rates are not calibrated, team-specific or guaranteed.",
+Fixture date or teams unresolved,0,See individual issues below; such candidates cannot be placed reliably on the Bangladesh date.,
+Position sequence flags,0,"A flag does not prove an error; ties, deductions, grouped tables and omissions need manual review.",
+Refresh,Manual,This is a static snapshot. The terminal does not schedule daily refreshes.,
+Competition table coverage,Africa / CAF Confederations Cup,No usable full table located on source page,https://scangoal.com/league/caf-confederations-cup
+Competition table coverage,Angola / Liga Bantu,No usable full table located on source page,https://scangoal.com/league/liga-bantu
+Competition table coverage,Andorra / Premier Division,No usable full table located on source page,https://scangoal.com/league/ad-premier-division
+Competition table coverage,Algeria / Algeria U20 Cup,No usable full table located on source page,https://scangoal.com/league/algeria-u20-cup
+Competition table coverage,Albania / 1st Division,12 displayed teams; season not stated,https://scangoal.com/league/al-1st-division
+Competition table coverage,Africa / CAF Champions League,No usable full table located on source page,https://scangoal.com/league/caf-champions-league
+Competition table coverage,Aruba / Division Di Honor,No usable full table located on source page,https://scangoal.com/league/division-di-honor
+Competition table coverage,Argentina / Primera Division,No usable full table located on source page,https://scangoal.com/league/ar-primera-division
+Competition table coverage,Argentina / Torneo Regional Amateur,No usable full table located on source page,https://scangoal.com/league/torneo-regional-amateur
+Competition table coverage,Armenia / Cup,No usable full table located on source page,https://scangoal.com/league/am-cup
+Competition table coverage,America / Copa Libertadores Women,No usable full table located on source page,https://scangoal.com/league/copa-libertadores-women
+Competition table coverage,Algeria / Algeria U20 League,No usable full table located on source page,https://scangoal.com/league/algeria-u20-league
+Competition table coverage,Africa / Cup Of Nations Qualifier,No usable full table located on source page,https://scangoal.com/league/cup-of-nations-qualifier
+Competition table coverage,Africa / ACNQU20,No usable full table located on source page,https://scangoal.com/league/acnqu20
+Competition table coverage,Asia / AFC Challenge League,No usable full table located on source page,https://scangoal.com/league/afc-challenge-league
+Competition table coverage,Australia / Australia A-League Women,11 displayed teams; season not stated,https://scangoal.com/league/australia-a-league-women
+Competition table coverage,Argentina / Youth League,No usable full table located on source page,https://scangoal.com/league/ar-youth-league
+Competition table coverage,Australia / Australia Championship,No usable full table located on source page,https://scangoal.com/league/australia-championship
+Competition table coverage,Asia / Asian Games,No usable full table located on source page,https://scangoal.com/league/asian-games
+Competition table coverage,Bangladesh / Premier League,13 displayed teams; season not stated,https://scangoal.com/league/bd-premier-league
+Competition table coverage,Azerbaijan / Cup,No usable full table located on source page,https://scangoal.com/league/az-cup
+Competition table coverage,Albania / Superliga,10 displayed teams; season 2026/27,https://scangoal.com/league/superliga
+Competition table coverage,Austria / Bundesliga,12 displayed teams; season 2026/27,https://scangoal.com/league/at-bundesliga
+Competition table coverage,Algeria / Ligue 1,16 displayed teams; season 2026/27,https://scangoal.com/league/dz-ligue-1
+Competition table coverage,Azerbaijan / Division 1,10 displayed teams; season not stated,https://scangoal.com/league/az-division-1
+Competition table coverage,Bahrain / Premier League,12 displayed teams; season not stated,https://scangoal.com/league/bh-premier-league
+Competition table coverage,America / CONCACAF Nations League,No usable full table located on source page,https://scangoal.com/league/concacaf-nations-league
+Competition table coverage,Argentina / Copa Santa Fe,No usable full table located on source page,https://scangoal.com/league/copa-santa-fe
+Competition table coverage,Bahrain / Division 2,12 displayed teams; season not stated,https://scangoal.com/league/bh-division-2
+Competition table coverage,Argentina / Torneo Federal A,No usable full table located on source page,https://scangoal.com/league/torneo-federal-a
+Competition table coverage,Asia / AFC Champions League Elite,32 displayed teams; season not stated,https://scangoal.com/league/afc-champions-league-elite
+Competition table coverage,Armenia / Armenia Premier League,No usable full table located on source page,https://scangoal.com/league/armenia-premier-league
+Competition table coverage,Asia / ASEAN Club Championship,14 displayed teams; season not stated,https://scangoal.com/league/asean-club-championship
+Competition table coverage,Argentina / Argentina Nacional Reserve League,20 displayed teams; season not stated,https://scangoal.com/league/argentina-nacional-reserve-league
+Competition table coverage,Austria / Austria League 1 Women,No usable full table located on source page,https://scangoal.com/league/austria-league-1-women
+Competition table coverage,Algeria / Ligue 2,32 displayed teams; season not stated,https://scangoal.com/league/dz-ligue-2
+Competition table coverage,Argentina / Primera C Metropolitana,No usable full table located on source page,https://scangoal.com/league/primera-c-metropolitana
+Competition table coverage,Azerbaijan / Premier League,12 displayed teams; season 2026/27,https://scangoal.com/league/az-premier-league
+Competition table coverage,Asia / AFC Champions League Two,32 displayed teams; season not stated,https://scangoal.com/league/afc-champions-league-two
+Competition table coverage,Angola / Girabola,No usable full table located on source page,https://scangoal.com/league/girabola
+Competition table coverage,Austria / Regionalliga,No usable full table located on source page,https://scangoal.com/league/at-regionalliga
+Competition table coverage,Argentina / Argentina Reserve League,No usable full table located on source page,https://scangoal.com/league/argentina-reserve-league
+Competition table coverage,Argentina / Primera B Metropolitana,No usable full table located on source page,https://scangoal.com/league/primera-b-metropolitana
+Competition table coverage,Austria / 2. Liga,16 displayed teams; season 2026/27,https://scangoal.com/league/at-2-liga
+Competition table coverage,Algeria / Algeria Elite Championship Women,No usable full table located on source page,https://scangoal.com/league/algeria-elite-championship-women
+Competition table coverage,Australia / A-League,12 displayed teams; season not stated,https://scangoal.com/league/a-league
+Competition table coverage,Austria / Landesliga,No usable full table located on source page,https://scangoal.com/league/landesliga
+Competition table coverage,Belgium / First Division B,33 displayed teams; season 2026/27,https://scangoal.com/league/first-division-b
+Competition table coverage,Belarus / Premier League,16 displayed teams; season 2026,https://scangoal.com/league/by-premier-league
+Competition table coverage,Argentina / Championship Women,16 displayed teams; season not stated,https://scangoal.com/league/championship-women
+Competition table coverage,Belgium / Reserve League,11 displayed teams; season not stated,https://scangoal.com/league/be-reserve-league
+Competition table coverage,Belgium / Division 1 Women,No usable full table located on source page,https://scangoal.com/league/be-division-1-women
+Competition table coverage,Belgium / Super League Women,8 displayed teams; season not stated,https://scangoal.com/league/be-super-league-women
+Competition table coverage,Bosnia & Herzegovina / Premier League,10 displayed teams; season 2026/27,https://scangoal.com/league/ba-premier-league
+Competition table coverage,Belgium / First Division A,18 displayed teams; season 2026/27,https://scangoal.com/league/first-division-a
+Competition table coverage,Bolivia / Bolivia Copa Division Profesional,No usable full table located on source page,https://scangoal.com/league/bolivia-copa-division-profesional
+Competition table coverage,Belgium / Second Amateur Division,No usable full table located on source page,https://scangoal.com/league/second-amateur-division
+Competition table coverage,Bosnia & Herzegovina / Bosnia & Herzegovina 1st League,No usable full table located on source page,https://scangoal.com/league/bosnia-herzegovina-1st-league
+Competition table coverage,Belarus / Division 1,No usable full table located on source page,https://scangoal.com/league/by-division-1
+Competition table coverage,Bosnia & Herzegovina / Bosnia & Herzegovina U19 Liga,No usable full table located on source page,https://scangoal.com/league/bosnia-herzegovina-u19-liga
+Competition table coverage,Brazil / Campeonato Pernambucano A2,No usable full table located on source page,https://scangoal.com/league/campeonato-pernambucano-a2
+Competition table coverage,Bolivia / Primera Division,16 displayed teams; season 2026,https://scangoal.com/league/bo-primera-division
+Competition table coverage,Botswana / Premier League,No usable full table located on source page,https://scangoal.com/league/bw-premier-league
+Competition table coverage,Bolivia / Bolivia Liga Nacional U19,No usable full table located on source page,https://scangoal.com/league/bolivia-liga-nacional-u19
+Competition table coverage,Belgium / First Amateur Division,No usable full table located on source page,https://scangoal.com/league/first-amateur-division
+Competition table coverage,Brazil / Brazil Campeonato Paraense U20,No usable full table located on source page,https://scangoal.com/league/brazil-campeonato-paraense-u20
+Competition table coverage,Brazil / Brazil Campeonato Mineiro 3,No usable full table located on source page,https://scangoal.com/league/brazil-campeonato-mineiro-3
+Competition table coverage,Brazil / Serie B,No usable full table located on source page,https://scangoal.com/league/br-serie-b
+Competition table coverage,Brazil / Copa do Brasil U20,No usable full table located on source page,https://scangoal.com/league/copa-do-brasil-u20
+Competition table coverage,Brazil / Campeonato Carioca B,No usable full table located on source page,https://scangoal.com/league/campeonato-carioca-b
+Competition table coverage,Brazil / Brazil Copa Atlantico U19 - 80 mins play,No usable full table located on source page,https://scangoal.com/league/brazil-copa-atlantico-u19-80-mins-play
+Competition table coverage,Brazil / Brazil Campeonato Carioca A2 U20,No usable full table located on source page,https://scangoal.com/league/brazil-campeonato-carioca-a2-u20
+Competition table coverage,Brazil / Brazil Campeonato Paraibano 2,No usable full table located on source page,https://scangoal.com/league/brazil-campeonato-paraibano-2
+Competition table coverage,Brazil / Campeonato Carioca B2,No usable full table located on source page,https://scangoal.com/league/campeonato-carioca-b2
+Competition table coverage,Argentina / Copa Argentina,No usable full table located on source page,https://scangoal.com/league/copa-argentina
+Competition table coverage,Bulgaria / Third League,No usable full table located on source page,https://scangoal.com/league/third-league
+Competition table coverage,Burkina Faso / League,No usable full table located on source page,https://scangoal.com/league/bf-league
+Competition table coverage,Brazil / Campeonato Brasileiro Women,No usable full table located on source page,https://scangoal.com/league/campeonato-brasileiro-women
+Competition table coverage,Brazil / Brazil Campeonato Carioca U20 Women,No usable full table located on source page,https://scangoal.com/league/brazil-campeonato-carioca-u20-women
+Competition table coverage,Burundi / Premier League,No usable full table located on source page,https://scangoal.com/league/bi-premier-league
+Competition table coverage,Cambodia / Cup,No usable full table located on source page,https://scangoal.com/league/kh-cup
+Competition table coverage,Brazil / Brazil Campeonato Carioca U20,No usable full table located on source page,https://scangoal.com/league/brazil-campeonato-carioca-u20
+Competition table coverage,Bulgaria / Cup,No usable full table located on source page,https://scangoal.com/league/bg-cup
+Competition table coverage,Brazil / Copa do Brasil,No usable full table located on source page,https://scangoal.com/league/copa-do-brasil
+Competition table coverage,Cameroon / Elite One,14 displayed teams; season not stated,https://scangoal.com/league/elite-one
+Competition table coverage,Bulgaria / 1st Professional League,No usable full table located on source page,https://scangoal.com/league/1st-professional-league
+Competition table coverage,Brazil / Brazil U20 Copa Sao Paulo Women,No usable full table located on source page,https://scangoal.com/league/brazil-u20-copa-sao-paulo-women
+Competition table coverage,Chile / Primera Division,16 displayed teams; season 2026,https://scangoal.com/league/cl-primera-division
+Competition table coverage,China / CHN LOW,No usable full table located on source page,https://scangoal.com/league/chn-low
+Competition table coverage,China / Super League Women,No usable full table located on source page,https://scangoal.com/league/cn-super-league-women
+Competition table coverage,Bulgaria / Second Professional League,No usable full table located on source page,https://scangoal.com/league/second-professional-league
+Competition table coverage,China / China Division 1,No usable full table located on source page,https://scangoal.com/league/china-division-1
+Competition table coverage,Chile / Segunda,No usable full table located on source page,https://scangoal.com/league/cl-segunda
+Competition table coverage,Brazil / BRAZIL SERIE A,22 displayed teams; season 2026,https://scangoal.com/league/brazil-serie-a
+Competition table coverage,Brazil / U20 League,No usable full table located on source page,https://scangoal.com/league/br-u20-league
+Competition table coverage,Brazil / Brazil Copa Goias U20,No usable full table located on source page,https://scangoal.com/league/brazil-copa-goias-u20
+Competition table coverage,Croatia / U19 League,No usable full table located on source page,https://scangoal.com/league/hr-u19-league
+Competition table coverage,Croatia / Croatia 2.NL,No usable full table located on source page,https://scangoal.com/league/croatia-2-nl
+Competition table coverage,Costa Rica / Primera Division,11 displayed teams; season 2026/27,https://scangoal.com/league/cr-primera-division
+Competition table coverage,Cyprus / Division 2,No usable full table located on source page,https://scangoal.com/league/cy-division-2
+Competition table coverage,Croatia / Croatia 3.NL,No usable full table located on source page,https://scangoal.com/league/croatia-3-nl
+Competition table coverage,Colombia / Primera Division B,No usable full table located on source page,https://scangoal.com/league/primera-division-b
+Competition table coverage,Croatia / Croatia HNL,10 displayed teams; season 2026/27,https://scangoal.com/league/croatia-hnl
+Competition table coverage,Colombia / Primera Division,No usable full table located on source page,https://scangoal.com/league/co-primera-division
+Competition table coverage,Costa Rica / Segunda,No usable full table located on source page,https://scangoal.com/league/cr-segunda
+Competition table coverage,China / FA Cup,No usable full table located on source page,https://scangoal.com/league/cn-fa-cup
+Competition table coverage,Czech Republic / Czechia 5. Liga,No usable full table located on source page,https://scangoal.com/league/czechia-5-liga
+Competition table coverage,China / China Division 2,No usable full table located on source page,https://scangoal.com/league/china-division-2
+Competition table coverage,Cyprus / Division 1,14 displayed teams; season 2026/27,https://scangoal.com/league/cy-division-1
+Competition table coverage,Czech Republic / Czechia 4. Liga,No usable full table located on source page,https://scangoal.com/league/czechia-4-liga
+Competition table coverage,Czech Republic / Synot Liga,18 displayed teams; season not stated,https://scangoal.com/league/synot-liga
+Competition table coverage,Czech Republic / 2. Liga,16 displayed teams; season 2026/27,https://scangoal.com/league/cz-2-liga
+Competition table coverage,Czech Republic / U19 League,No usable full table located on source page,https://scangoal.com/league/cz-u19-league
+Competition table coverage,Denmark / U19 League,No usable full table located on source page,https://scangoal.com/league/dk-u19-league
+Competition table coverage,Denmark / Womens Elitedivisionen,No usable full table located on source page,https://scangoal.com/league/womens-elitedivisionen
+Competition table coverage,Costa Rica / Primera Division Women,No usable full table located on source page,https://scangoal.com/league/primera-division-women
+Competition table coverage,Ecuador / Cup,No usable full table located on source page,https://scangoal.com/league/ec-cup
+Competition table coverage,Croatia / 1.HNL,No usable full table located on source page,https://scangoal.com/league/1-hnl
+Competition table coverage,Denmark / Denmark Future Cup,No usable full table located on source page,https://scangoal.com/league/denmark-future-cup
+Competition table coverage,Denmark / 1st Division,12 displayed teams; season 2026/27,https://scangoal.com/league/dk-1st-division
+Competition table coverage,Denmark / Denmark Division 3,No usable full table located on source page,https://scangoal.com/league/denmark-division-3
+Competition table coverage,Denmark / Super League,12 displayed teams; season 2026/27,https://scangoal.com/league/superliga-denmark
+Competition table coverage,Denmark / DENMARK DIVISION 2,12 displayed teams; season 2026/27,https://scangoal.com/league/denmark-division-2
+Competition table coverage,China / China Super League,16 displayed teams; season 2026,https://scangoal.com/league/china-super-league
+Competition table coverage,Egypt / Egypt Division 1,20 displayed teams; season 2026/27,https://scangoal.com/league/egypt-division-1
+Competition table coverage,Czech Republic / 3. Liga,No usable full table located on source page,https://scangoal.com/league/cz-3-liga
+Competition table coverage,Ecuador / Primera Division,16 displayed teams; season 2026,https://scangoal.com/league/ec-primera-division
+Competition table coverage,China / China U20 League,No usable full table located on source page,https://scangoal.com/league/china-u20-league
+Competition table coverage,England / National League South,24 displayed teams; season not stated,https://scangoal.com/league/national-league-south
+Competition table coverage,England / League 1,24 displayed teams; season not stated,https://scangoal.com/league/league-1
+Competition table coverage,England / League 2,24 displayed teams; season not stated,https://scangoal.com/league/league-2
+Competition table coverage,England / England Isthmian Division 1 North,No usable full table located on source page,https://scangoal.com/league/england-isthmian-division-1-north
+Competition table coverage,England / FA Premier Women,No usable full table located on source page,https://scangoal.com/league/fa-premier-women
+Competition table coverage,Egypt / Egypt 2nd Division B,No usable full table located on source page,https://scangoal.com/league/egypt-2nd-division-b
+Competition table coverage,England / English Ryman Premier,22 displayed teams; season not stated,https://scangoal.com/league/english-ryman-premier
+Competition table coverage,England / Premier League 2,No usable full table located on source page,https://scangoal.com/league/premier-league-2
+Competition table coverage,England / England National League Premier Women,No usable full table located on source page,https://scangoal.com/league/england-national-league-premier-women
+Competition table coverage,England / England Isthmian Division 1 South,No usable full table located on source page,https://scangoal.com/league/england-isthmian-division-1-south
+Competition table coverage,England / National League North,24 displayed teams; season not stated,https://scangoal.com/league/national-league-north
+Competition table coverage,England / Central Reserves League,No usable full table located on source page,https://scangoal.com/league/central-reserves-league
+Competition table coverage,England / Northern Premier League,22 displayed teams; season not stated,https://scangoal.com/league/northern-premier-league
+Competition table coverage,England / League Cup Women,No usable full table located on source page,https://scangoal.com/league/league-cup-women
+Competition table coverage,England / Womens Super League 2,12 displayed teams; season not stated,https://scangoal.com/league/womens-super-league-2
+Competition table coverage,England / Southern League Premier,44 displayed teams; season not stated,https://scangoal.com/league/southern-league-premier
+Competition table coverage,England / EFL Cup,No usable full table located on source page,https://scangoal.com/league/efl-cup
+Competition table coverage,England / England FA Trophy,No usable full table located on source page,https://scangoal.com/league/england-fa-trophy
+Competition table coverage,Cambodia / Premier League,11 displayed teams; season not stated,https://scangoal.com/league/kh-premier-league
+Competition table coverage,Estonia / Meistriliiga,No usable full table located on source page,https://scangoal.com/league/meistriliiga
+Competition table coverage,Ethiopia / Ethiopia - ETH HLW,No usable full table located on source page,https://scangoal.com/league/ethiopia-eth-hlw
+Competition table coverage,England / England Development League 2,17 displayed teams; season not stated,https://scangoal.com/league/england-development-league-2
+Competition table coverage,England / English U21 Premier League Cup,No usable full table located on source page,https://scangoal.com/league/english-u21-premier-league-cup
+Competition table coverage,England / FA Cup,No usable full table located on source page,https://scangoal.com/league/fa-cup-2
+Competition table coverage,Estonia / U19 League,No usable full table located on source page,https://scangoal.com/league/ee-u19-league
+Competition table coverage,Ethiopia / Ethiopia Women Higher League,8 displayed teams; season not stated,https://scangoal.com/league/ethiopia-women-higher-league
+Competition table coverage,Egypt / 2nd Division,20 displayed teams; season 2026/27,https://scangoal.com/league/eg-2nd-division
+Competition table coverage,England / National League,24 displayed teams; season not stated,https://scangoal.com/league/national-league
+Competition table coverage,England / English Isthmian Division 1 North,No usable full table located on source page,https://scangoal.com/league/english-isthmian-division-1-north
+Competition table coverage,Ethiopia / Premier League,18 displayed teams; season not stated,https://scangoal.com/league/et-premier-league
+Competition table coverage,Ethiopia / Ethiopia Higher League,No usable full table located on source page,https://scangoal.com/league/ethiopia-higher-league
+Competition table coverage,France / France Ligue National,No usable full table located on source page,https://scangoal.com/league/france-ligue-national
+Competition table coverage,France / Division 1 Women,12 displayed teams; season not stated,https://scangoal.com/league/fr-division-1-women
+Competition table coverage,France / France Ligue National 2,No usable full table located on source page,https://scangoal.com/league/france-ligue-national-2
+Competition table coverage,Gambia / Division 2,15 displayed teams; season not stated,https://scangoal.com/league/gm-division-2
+Competition table coverage,England / England National League Cup,No usable full table located on source page,https://scangoal.com/league/england-national-league-cup
+Competition table coverage,France / Cup,No usable full table located on source page,https://scangoal.com/league/fr-cup
+Competition table coverage,France / Ligue 2,18 displayed teams; season 2026/27,https://scangoal.com/league/fr-ligue-2
+Competition table coverage,Ethiopia / Ethiopia Premier League Women,No usable full table located on source page,https://scangoal.com/league/ethiopia-premier-league-women
+Competition table coverage,England / EFL Trophy,No usable full table located on source page,https://scangoal.com/league/efl-trophy
+Competition table coverage,Georgia / Erovnuli Liga 3,No usable full table located on source page,https://scangoal.com/league/erovnuli-liga-3
+Competition table coverage,Georgia / Erovnuli Liga 2,No usable full table located on source page,https://scangoal.com/league/erovnuli-liga-2
+Competition table coverage,France / U19 League,No usable full table located on source page,https://scangoal.com/league/fr-u19-league
+Competition table coverage,Germany / U19 Bundesliga,No usable full table located on source page,https://scangoal.com/league/u19-bundesliga
+Competition table coverage,Germany / Bundesliga 2,18 displayed teams; season 2026/27,https://scangoal.com/league/bundesliga-2
+Competition table coverage,Georgia / Erovnuli Liga,13 displayed teams; season 2026,https://scangoal.com/league/erovnuli-liga
+Competition table coverage,Ghana / Premier League,18 displayed teams; season not stated,https://scangoal.com/league/gh-premier-league
+Competition table coverage,Gibraltar / National League,No usable full table located on source page,https://scangoal.com/league/gi-national-league
+Competition table coverage,Germany / 3.Liga,20 displayed teams; season 2026/27,https://scangoal.com/league/de-3liga
+Competition table coverage,Germany / Germany DFB Pokal,No usable full table located on source page,https://scangoal.com/league/germany-dfb-pokal
+Competition table coverage,Germany / Bundesliga Women,14 displayed teams; season not stated,https://scangoal.com/league/bundesliga-women
+Competition table coverage,Ghana / Division 1,48 displayed teams; season not stated,https://scangoal.com/league/gh-division-1
+Competition table coverage,Greece / Super League 2,16 displayed teams; season not stated,https://scangoal.com/league/super-league-2
+Competition table coverage,Greece / Cup,No usable full table located on source page,https://scangoal.com/league/gr-cup
+Competition table coverage,Greece / Super League,14 displayed teams; season 2026/27,https://scangoal.com/league/super-league-greece
+Competition table coverage,Greece / Football League 2,No usable full table located on source page,https://scangoal.com/league/football-league-2
+Competition table coverage,Germany / Regionalliga,No usable full table located on source page,https://scangoal.com/league/de-regionalliga
+Competition table coverage,Greece / U19 League,13 displayed teams; season not stated,https://scangoal.com/league/gr-u19-league
+Competition table coverage,Hungary / NB1 Women,No usable full table located on source page,https://scangoal.com/league/nb1-women
+Competition table coverage,Hong Kong / Hong Kong U22 League,11 displayed teams; season not stated,https://scangoal.com/league/hong-kong-u22-league
+Competition table coverage,Honduras / Honduras Reserve League,No usable full table located on source page,https://scangoal.com/league/honduras-reserve-league
+Competition table coverage,Hungary / NB I,No usable full table located on source page,https://scangoal.com/league/nb-i
+Competition table coverage,India / India I-League 3,No usable full table located on source page,https://scangoal.com/league/india-i-league-3
+Competition table coverage,Honduras / Liga Nacional,No usable full table located on source page,https://scangoal.com/league/liga-nacional
+Competition table coverage,Greece / Super League Women,No usable full table located on source page,https://scangoal.com/league/gr-super-league-women
+Competition table coverage,India / India Delhi Premier League,No usable full table located on source page,https://scangoal.com/league/india-delhi-premier-league
+Competition table coverage,India / Super League,No usable full table located on source page,https://scangoal.com/league/in-super-league
+Competition table coverage,India / I-League,No usable full table located on source page,https://scangoal.com/league/i-league
+Competition table coverage,Guatemala / Primera Division,No usable full table located on source page,https://scangoal.com/league/gt-primera-division
+Competition table coverage,India / India U21 Development League,No usable full table located on source page,https://scangoal.com/league/india-u21-development-league
+Competition table coverage,Hungary / NB III,No usable full table located on source page,https://scangoal.com/league/nb-iii
+Competition table coverage,India / India Shillong Champions Cup,No usable full table located on source page,https://scangoal.com/league/india-shillong-champions-cup
+Competition table coverage,India / Regional Cup,No usable full table located on source page,https://scangoal.com/league/in-regional-cup
+Competition table coverage,Hong Kong / Premier League,11 displayed teams; season 2026/27,https://scangoal.com/league/hk-premier-league
+Competition table coverage,India / India Shillong 1st Division,No usable full table located on source page,https://scangoal.com/league/india-shillong-1st-division
+Competition table coverage,Hong Kong / Division 2,No usable full table located on source page,https://scangoal.com/league/hk-division-2
+Competition table coverage,Hungary / NB II,16 displayed teams; season 2026/27,https://scangoal.com/league/nb-ii
+Competition table coverage,India / Shillong Premier League,10 displayed teams; season not stated,https://scangoal.com/league/shillong-premier-league
+Competition table coverage,Hong Kong / Division 1,14 displayed teams; season not stated,https://scangoal.com/league/hk-division-1
+Competition table coverage,Indonesia / Liga 2,No usable full table located on source page,https://scangoal.com/league/id-liga-2
+Competition table coverage,India / India Guwahati Premier League,12 displayed teams; season not stated,https://scangoal.com/league/india-guwahati-premier-league
+Competition table coverage,International / Premier League International Cup,No usable full table located on source page,https://scangoal.com/league/premier-league-international-cup
+Competition table coverage,Indonesia / U20 League,No usable full table located on source page,https://scangoal.com/league/id-u20-league
+Competition table coverage,Guatemala / Guatemala Segunda Division,No usable full table located on source page,https://scangoal.com/league/guatemala-segunda-division
+Competition table coverage,Hungary / U19 League,No usable full table located on source page,https://scangoal.com/league/hu-u19-league
+Competition table coverage,International / Gulf Club Championships,No usable full table located on source page,https://scangoal.com/league/gulf-club-championships
+Competition table coverage,India / India IFA Shield,No usable full table located on source page,https://scangoal.com/league/india-ifa-shield
+Competition table coverage,India / India Mumbai Elite League,No usable full table located on source page,https://scangoal.com/league/india-mumbai-elite-league
+Competition table coverage,Indonesia / Liga 1 Women,6 displayed teams; season not stated,https://scangoal.com/league/liga-1-women-indonesia
+Competition table coverage,Indonesia / Liga 1,18 displayed teams; season not stated,https://scangoal.com/league/id-liga-1
+Competition table coverage,Iraq / Iraq League,20 displayed teams; season 2026/27,https://scangoal.com/league/iraq-league
+Competition table coverage,International / Womens World Cup Qual,No usable full table located on source page,https://scangoal.com/league/womens-world-cup-qual
+Competition table coverage,Indonesia / Indonesia Cup,No usable full table located on source page,https://scangoal.com/league/indonesia-cup
+Competition table coverage,Iran / 1st Division,No usable full table located on source page,https://scangoal.com/league/ir-1st-division
+Competition table coverage,International / U19 International,No usable full table located on source page,https://scangoal.com/league/u19-international
+Competition table coverage,India / India Bangalore Super Division,No usable full table located on source page,https://scangoal.com/league/india-bangalore-super-division
+Competition table coverage,Iran / Pro League,18 displayed teams; season 2026/27,https://scangoal.com/league/ir-pro-league
+Competition table coverage,Iraq / Iraq First Division,No usable full table located on source page,https://scangoal.com/league/iraq-first-division
+Competition table coverage,Indonesia / Indonesia Liga Nusantara,No usable full table located on source page,https://scangoal.com/league/indonesia-liga-nusantara
+Competition table coverage,Iraq / Iraq U21 League,No usable full table located on source page,https://scangoal.com/league/iraq-u21-league
+Competition table coverage,International / Womens International,No usable full table located on source page,https://scangoal.com/league/womens-international
+Competition table coverage,International / Gulf Cup,No usable full table located on source page,https://scangoal.com/league/gulf-cup
+Competition table coverage,Israel / Israel Liga Bet South,No usable full table located on source page,https://scangoal.com/league/israel-liga-bet-south
+Competition table coverage,Ireland / Senior League,No usable full table located on source page,https://scangoal.com/league/senior-league
+Competition table coverage,Israel / Cup,No usable full table located on source page,https://scangoal.com/league/il-cup
+Competition table coverage,Israel / Premier League Women,8 displayed teams; season not stated,https://scangoal.com/league/il-premier-league-women
+Competition table coverage,Israel / Premier League,14 displayed teams; season 2026/27,https://scangoal.com/league/il-premier-league
+Competition table coverage,Italy / Italy Campionato Primavera 3,No usable full table located on source page,https://scangoal.com/league/italy-campionato-primavera-3
+Competition table coverage,Italy / Campionato Primavera,No usable full table located on source page,https://scangoal.com/league/campionato-primavera
+Competition table coverage,Italy / Campionato Primavera 1,No usable full table located on source page,https://scangoal.com/league/campionato-primavera-1
+Competition table coverage,Hong Kong / Hong Kong League Cup,No usable full table located on source page,https://scangoal.com/league/hong-kong-league-cup
+Competition table coverage,Italy / Serie B,20 displayed teams; season 2026/27,https://scangoal.com/league/it-serie-b
+Competition table coverage,Italy / Campionato Primavera 2,No usable full table located on source page,https://scangoal.com/league/campionato-primavera-2
+Competition table coverage,Italy / Eccellenza,No usable full table located on source page,https://scangoal.com/league/eccellenza
+Competition table coverage,Israel / Leumit Liga,16 displayed teams; season 2026/27,https://scangoal.com/league/leumit-liga
+Competition table coverage,Israel / Liga Alef,36 displayed teams; season not stated,https://scangoal.com/league/liga-alef
+Competition table coverage,Italy / Primavera Cup U20,No usable full table located on source page,https://scangoal.com/league/primavera-cup-u20
+Competition table coverage,India / Mizoram Premier League,No usable full table located on source page,https://scangoal.com/league/mizoram-premier-league
+Competition table coverage,Italy / Serie D Cup,No usable full table located on source page,https://scangoal.com/league/serie-d-cup
+Competition table coverage,Japan / Japan Women Empowerment League,12 displayed teams; season not stated,https://scangoal.com/league/japan-women-empowerment-league
+Competition table coverage,Israel / Liga Bet North,No usable full table located on source page,https://scangoal.com/league/liga-bet-north
+Competition table coverage,Ivory Coast / Ivory Coast Ligue 2,No usable full table located on source page,https://scangoal.com/league/ivory-coast-ligue-2
+Competition table coverage,Japan / Japan FA Cup,No usable full table located on source page,https://scangoal.com/league/japan-fa-cup
+Competition table coverage,Jordan / Pro League,10 displayed teams; season not stated,https://scangoal.com/league/jo-pro-league
+Competition table coverage,Italy / Serie A Women,No usable full table located on source page,https://scangoal.com/league/serie-a-women
+Competition table coverage,Japan / Japan J League U21,11 displayed teams; season not stated,https://scangoal.com/league/japan-j-league-u21
+Competition table coverage,Italy / Coppa Italia,No usable full table located on source page,https://scangoal.com/league/coppa-italia
+Competition table coverage,Italy / Serie C,No usable full table located on source page,https://scangoal.com/league/it-serie-c
+Competition table coverage,Jamaica / Jamaica Premier League,14 displayed teams; season not stated,https://scangoal.com/league/jamaica-premier-league
+Competition table coverage,Japan / Cup,No usable full table located on source page,https://scangoal.com/league/jp-cup
+Competition table coverage,Italy / Serie B Women,No usable full table located on source page,https://scangoal.com/league/serie-b-women
+Competition table coverage,Japan / Football League,16 displayed teams; season not stated,https://scangoal.com/league/football-league
+Competition table coverage,Japan / Cup Women,No usable full table located on source page,https://scangoal.com/league/jp-cup-women
+Competition table coverage,Japan / J-League 2,20 displayed teams; season 2026/27,https://scangoal.com/league/j-league-2
+Competition table coverage,Japan / J-League,20 displayed teams; season 2026/27,https://scangoal.com/league/j-league
+Competition table coverage,Jordan / 1st Division,12 displayed teams; season not stated,https://scangoal.com/league/jo-1st-division
+Competition table coverage,Jordan / Shield Cup,No usable full table located on source page,https://scangoal.com/league/shield-cup
+Competition table coverage,Kenya / Kenya League Women,No usable full table located on source page,https://scangoal.com/league/kenya-league-women
+Competition table coverage,Kosovo / Kosovo U19 League,No usable full table located on source page,https://scangoal.com/league/kosovo-u19-league
+Competition table coverage,Jordan / Jordan Youth League,12 displayed teams; season not stated,https://scangoal.com/league/jordan-youth-league
+Competition table coverage,Japan / Regional League,No usable full table located on source page,https://scangoal.com/league/jp-regional-league
+Competition table coverage,Kosovo / Kosovo Superliga,No usable full table located on source page,https://scangoal.com/league/kosovo-superliga
+Competition table coverage,Kazakhstan / Premier League,16 displayed teams; season 2026,https://scangoal.com/league/kz-premier-league
+Competition table coverage,Kenya / Super League,No usable full table located on source page,https://scangoal.com/league/ke-super-league
+Competition table coverage,Kuwait / League,12 displayed teams; season not stated,https://scangoal.com/league/kw-league
+Competition table coverage,Japan / J-League 3,20 displayed teams; season 2026/27,https://scangoal.com/league/j-league-3
+Competition table coverage,Latvia / Cup,No usable full table located on source page,https://scangoal.com/league/lv-cup
+Competition table coverage,Ivory Coast / Premier Division,16 displayed teams; season not stated,https://scangoal.com/league/ci-premier-division
+Competition table coverage,Laos / Premier League,No usable full table located on source page,https://scangoal.com/league/premier-league-laos
+Competition table coverage,Liberia / Liberia National League Women,No usable full table located on source page,https://scangoal.com/league/liberia-national-league-women
+Competition table coverage,Italy / Serie D,No usable full table located on source page,https://scangoal.com/league/serie-d
+Competition table coverage,Liberia / Second Division,No usable full table located on source page,https://scangoal.com/league/lr-second-division
+Competition table coverage,Malaysia / Malaysia Liga A1 Semi Pro,No usable full table located on source page,https://scangoal.com/league/malaysia-liga-a1-semi-pro
+Competition table coverage,Lebanon / League,No usable full table located on source page,https://scangoal.com/league/lb-league
+Competition table coverage,Macedonia / North Macedonia U19 League,No usable full table located on source page,https://scangoal.com/league/north-macedonia-u19-league
+Competition table coverage,Malaysia / Presidents Cup,No usable full table located on source page,https://scangoal.com/league/presidents-cup
+Competition table coverage,Malawi / Super League,No usable full table located on source page,https://scangoal.com/league/mw-super-league
+Competition table coverage,Lithuania / 1 Lyga,No usable full table located on source page,https://scangoal.com/league/1-lyga
+Competition table coverage,Israel / Israel U19 Elite Division,No usable full table located on source page,https://scangoal.com/league/israel-u19-elite-division
+Competition table coverage,Latvia / 1 Liga,14 displayed teams; season 2026,https://scangoal.com/league/lv-1-liga
+Competition table coverage,Maldives / Premier League,No usable full table located on source page,https://scangoal.com/league/premier-league-maldives
+Competition table coverage,Malawi / Malawi League Women,No usable full table located on source page,https://scangoal.com/league/malawi-league-women
+Competition table coverage,Malaysia / FA Cup,No usable full table located on source page,https://scangoal.com/league/my-fa-cup
+Competition table coverage,Mali / Premiere Division,14 displayed teams; season not stated,https://scangoal.com/league/premiere-division
+Competition table coverage,Malta / Premier League,12 displayed teams; season 2026/27,https://scangoal.com/league/mt-premier-league
+Competition table coverage,Mauritania / Division 1,14 displayed teams; season not stated,https://scangoal.com/league/mr-division-1
+Competition table coverage,Luxembourg / Promotion D’Honneur,No usable full table located on source page,https://scangoal.com/league/promotion-d-honneur
+Competition table coverage,Lithuania / Cup,No usable full table located on source page,https://scangoal.com/league/lt-cup
+Competition table coverage,Luxembourg / Division Nationale,16 displayed teams; season 2026/27,https://scangoal.com/league/division-nationale
+Competition table coverage,Mexico / Mexico U21 League,No usable full table located on source page,https://scangoal.com/league/mexico-u21-league
+Competition table coverage,Mexico / Liga Premier,No usable full table located on source page,https://scangoal.com/league/liga-premier
+Competition table coverage,Macedonia / 1. MFL,10 displayed teams; season 2026/27,https://scangoal.com/league/1-mfl
+Competition table coverage,Mexico / Mexico Liga TDP,No usable full table located on source page,https://scangoal.com/league/mexico-liga-tdp
+Competition table coverage,Mexico / Mexico Liga MX U19 Femenil,No usable full table located on source page,https://scangoal.com/league/mexico-liga-mx-u19-femenil
+Competition table coverage,Mexico / Mexico Liga de Expansion,No usable full table located on source page,https://scangoal.com/league/mexico-liga-de-expansion
+Competition table coverage,Mongolia / Premier League,No usable full table located on source page,https://scangoal.com/league/mn-premier-league
+Competition table coverage,Morocco / Moroccan Botola 2,16 displayed teams; season not stated,https://scangoal.com/league/moroccan-botola-2
+Competition table coverage,Montenegro / Druga Liga,No usable full table located on source page,https://scangoal.com/league/druga-liga
+Competition table coverage,Mexico / Mexico Segunda Division,No usable full table located on source page,https://scangoal.com/league/mexico-segunda-division
+Competition table coverage,Mexico / Mexico Liga MX U19,No usable full table located on source page,https://scangoal.com/league/mexico-liga-mx-u19
+Competition table coverage,Montenegro / Montenegro Prva Liga,10 displayed teams; season 2026/27,https://scangoal.com/league/montenegro-prva-liga
+Competition table coverage,Mexico / Mexico Liga MX Femenil,No usable full table located on source page,https://scangoal.com/league/mexico-liga-mx-femenil
+Competition table coverage,Myanmar / National League,12 displayed teams; season not stated,https://scangoal.com/league/mm-national-league
+Competition table coverage,Myanmar / League 2,No usable full table located on source page,https://scangoal.com/league/mm-league-2
+Competition table coverage,Netherlands / Reserve League,20 displayed teams; season not stated,https://scangoal.com/league/nl-reserve-league
+Competition table coverage,Netherlands / Derde Divisie,No usable full table located on source page,https://scangoal.com/league/derde-divisie
+Competition table coverage,Morocco / GNF 1,16 displayed teams; season not stated,https://scangoal.com/league/gnf-1
+Competition table coverage,Liberia / First Division,No usable full table located on source page,https://scangoal.com/league/lr-first-division
+Competition table coverage,Myanmar / U20 League,No usable full table located on source page,https://scangoal.com/league/u20-league-myanmar
+Competition table coverage,Malta / Malta Challenge League,16 displayed teams; season not stated,https://scangoal.com/league/malta-challenge-league
+Competition table coverage,Netherlands / Tweede Divisie,18 displayed teams; season 2026/27,https://scangoal.com/league/tweede-divisie
+Competition table coverage,New Zealand / Women's Premier League,No usable full table located on source page,https://scangoal.com/league/women-s-premier-league
+Competition table coverage,New Zealand / Premiership,11 displayed teams; season not stated,https://scangoal.com/league/nz-premiership
+Competition table coverage,Malaysia / Premier League,12 displayed teams; season 2026/27,https://scangoal.com/league/my-premier-league
+Competition table coverage,Netherlands / Youth Eredivisie,No usable full table located on source page,https://scangoal.com/league/youth-eredivisie
+Competition table coverage,Niger / Niger Super League,No usable full table located on source page,https://scangoal.com/league/niger-super-league
+Competition table coverage,Oman / League,14 displayed teams; season not stated,https://scangoal.com/league/om-league
+Competition table coverage,Northern Ireland / Intermediate Cup,No usable full table located on source page,https://scangoal.com/league/intermediate-cup
+Competition table coverage,Oman / Oman Professional League Cup,No usable full table located on source page,https://scangoal.com/league/oman-professional-league-cup
+Competition table coverage,Mozambique / Mozambique Mocambola,No usable full table located on source page,https://scangoal.com/league/mozambique-mocambola
+Competition table coverage,Norway / NM Cup Junior,No usable full table located on source page,https://scangoal.com/league/nm-cup-junior
+Competition table coverage,Norway / Womens Toppserien,14 displayed teams; season not stated,https://scangoal.com/league/womens-toppserien
+Competition table coverage,Norway / 2nd Division,28 displayed teams; season not stated,https://scangoal.com/league/no-2nd-division
+Competition table coverage,Northern Ireland / Championship,16 displayed teams; season not stated,https://scangoal.com/league/championship-northern-ireland
+Competition table coverage,Northern Ireland / Premiership,12 displayed teams; season not stated,https://scangoal.com/league/premiership-2
+Competition table coverage,Netherlands / Cup,No usable full table located on source page,https://scangoal.com/league/nl-cup
+Competition table coverage,Paraguay / Primera Division Reserves,No usable full table located on source page,https://scangoal.com/league/primera-division-reserves
+Competition table coverage,Netherlands / Eerste Divisie,20 displayed teams; season 2026/27,https://scangoal.com/league/eerste-divisie
+Competition table coverage,Panama / Panama Liga Prom,No usable full table located on source page,https://scangoal.com/league/panama-liga-prom
+Competition table coverage,Peru / PER CDLL,No usable full table located on source page,https://scangoal.com/league/per-cdll
+Competition table coverage,Norway / Eliteserien,No usable full table located on source page,https://scangoal.com/league/eliteserien
+Competition table coverage,Nicaragua / Apertura,No usable full table located on source page,https://scangoal.com/league/ni-apertura
+Competition table coverage,Paraguay / Paraguay Primera B,No usable full table located on source page,https://scangoal.com/league/paraguay-primera-b
+Competition table coverage,Northern Ireland / Premiership Development League,No usable full table located on source page,https://scangoal.com/league/premiership-development-league
+Competition table coverage,Paraguay / Primera Division,12 displayed teams; season 2026,https://scangoal.com/league/py-primera-division
+Competition table coverage,Panama / Premier League,No usable full table located on source page,https://scangoal.com/league/pa-premier-league
+Competition table coverage,Peru / PERU LIGA 2,No usable full table located on source page,https://scangoal.com/league/peru-liga-2
+Competition table coverage,Moldova / Divizia Nationala,8 displayed teams; season 2026/27,https://scangoal.com/league/divizia-nationala
+Competition table coverage,Philippines / UAAP Football Championship,No usable full table located on source page,https://scangoal.com/league/uaap-football-championship
+Competition table coverage,Peru / Primera Division,No usable full table located on source page,https://scangoal.com/league/pe-primera-division
+Competition table coverage,Portugal / Portugal U19 League,No usable full table located on source page,https://scangoal.com/league/portugal-u19-league
+Competition table coverage,Norway / 3 Division,No usable full table located on source page,https://scangoal.com/league/3-division
+Competition table coverage,Portugal / Portugal Liga 3,20 displayed teams; season 2026/27,https://scangoal.com/league/portugal-liga-3
+Competition table coverage,Poland / U19 League,No usable full table located on source page,https://scangoal.com/league/pl-u19-league
+Competition table coverage,Panama / First Division Women,No usable full table located on source page,https://scangoal.com/league/first-division-women
+Competition table coverage,Portugal / Portugal Campeonato Nacional II Women,13 displayed teams; season not stated,https://scangoal.com/league/portugal-campeonato-nacional-ii-women
+Competition table coverage,Poland / Cup,No usable full table located on source page,https://scangoal.com/league/pl-cup
+Competition table coverage,Norway / Norway Division 1,No usable full table located on source page,https://scangoal.com/league/norway-division-1
+Competition table coverage,Qatar / Qatar U20 League,No usable full table located on source page,https://scangoal.com/league/qatar-u20-league
+Competition table coverage,Qatar / Stars League,14 displayed teams; season 2026/27,https://scangoal.com/league/stars-league
+Competition table coverage,Paraguay / Paraguay Division Intermedia,16 displayed teams; season not stated,https://scangoal.com/league/paraguay-division-intermedia
+Competition table coverage,Poland / Ekstraklasa,18 displayed teams; season 2026/27,https://scangoal.com/league/ekstraklasa
+Competition table coverage,Portugal / Segunda Liga,18 displayed teams; season 2026/27,https://scangoal.com/league/segunda-liga
+Competition table coverage,Poland / IV Liga,No usable full table located on source page,https://scangoal.com/league/iv-liga
+Competition table coverage,Portugal / U23 League,20 displayed teams; season 2026/27,https://scangoal.com/league/u23-league
+Competition table coverage,Portugal / Portugal Campeonato Nacional,57 displayed teams; season 2026/27,https://scangoal.com/league/portugal-campeonato-nacional
+Competition table coverage,Poland / 1 Liga,18 displayed teams; season 2026/27,https://scangoal.com/league/pl-1-liga
+Competition table coverage,Egypt / Egypt Cup,No usable full table located on source page,https://scangoal.com/league/egypt-cup
+Competition table coverage,Russia / Youth Championship Division B,No usable full table located on source page,https://scangoal.com/league/youth-championship-division-b
+Competition table coverage,Russia / YOUTH CHAMPIONSHIP,No usable full table located on source page,https://scangoal.com/league/youth-championship
+Competition table coverage,Romania / Liga 1 Women,8 displayed teams; season not stated,https://scangoal.com/league/ro-liga-1-women
+Competition table coverage,Qatar / Cup,19 displayed teams; season not stated,https://scangoal.com/league/qa-cup
+Competition table coverage,Puerto Rico / Puerto Rico League,No usable full table located on source page,https://scangoal.com/league/puerto-rico-league
+Competition table coverage,Salvador / Segunda Division,No usable full table located on source page,https://scangoal.com/league/sv-segunda-division
+Competition table coverage,Mexico / Clausura,No usable full table located on source page,https://scangoal.com/league/mx-clausura
+Competition table coverage,Romania / Liga III,No usable full table located on source page,https://scangoal.com/league/liga-iii
+Competition table coverage,Russia / Cup,No usable full table located on source page,https://scangoal.com/league/ru-cup
+Competition table coverage,Portugal / Cup,No usable full table located on source page,https://scangoal.com/league/pt-cup
+Competition table coverage,Rwanda / Rwanda National Football League,18 displayed teams; season not stated,https://scangoal.com/league/rwanda-national-football-league
+Competition table coverage,Russia / National Football League,18 displayed teams; season 2026/27,https://scangoal.com/league/national-football-league
+Competition table coverage,Saudi Arabia / Division 2,32 displayed teams; season not stated,https://scangoal.com/league/sa-division-2
+Competition table coverage,Russia / Women Premier Division,No usable full table located on source page,https://scangoal.com/league/women-premier-division
+Competition table coverage,Scotland / Premiership,12 displayed teams; season not stated,https://scangoal.com/league/premiership-scotland
+Competition table coverage,Romania / Liga 1,16 displayed teams; season 2026/27,https://scangoal.com/league/ro-liga-1
+Competition table coverage,Salvador / Apertura,No usable full table located on source page,https://scangoal.com/league/sv-apertura
+Competition table coverage,Saudi Arabia / Division 1,18 displayed teams; season 2026/27,https://scangoal.com/league/sa-division-1
+Competition table coverage,Scotland / Championship,10 displayed teams; season not stated,https://scangoal.com/league/championship-2
+Competition table coverage,Poland / 2 Liga,18 displayed teams; season 2026/27,https://scangoal.com/league/pl-2-liga
+Competition table coverage,Nigeria / Premier League,20 displayed teams; season not stated,https://scangoal.com/league/ng-premier-league
+Competition table coverage,Qatar / League 2,12 displayed teams; season 2026/27,https://scangoal.com/league/qa-league-2
+Competition table coverage,Portugal / League Cup,No usable full table located on source page,https://scangoal.com/league/pt-league-cup
+Competition table coverage,Scotland / Lowland League,33 displayed teams; season not stated,https://scangoal.com/league/lowland-league
+Competition table coverage,Scotland / Highland League,18 displayed teams; season not stated,https://scangoal.com/league/highland-league
+Competition table coverage,Scotland / League One,10 displayed teams; season not stated,https://scangoal.com/league/league-one
+Competition table coverage,Saudi Arabia / Saudi Arabia U21 League,No usable full table located on source page,https://scangoal.com/league/saudi-arabia-u21-league
+Competition table coverage,Scotland / League Challenge Cup,No usable full table located on source page,https://scangoal.com/league/league-challenge-cup
+Competition table coverage,Scotland / FA Cup,No usable full table located on source page,https://scangoal.com/league/fa-cup
+Competition table coverage,San Marino / Campionato,16 displayed teams; season not stated,https://scangoal.com/league/campionato
+Competition table coverage,Salvador / Reserves League,No usable full table located on source page,https://scangoal.com/league/reserves-league
+Competition table coverage,Senegal / Ligue 2,No usable full table located on source page,https://scangoal.com/league/sn-ligue-2
+Competition table coverage,Serbia / Super Liga Women,No usable full table located on source page,https://scangoal.com/league/super-liga-women
+Competition table coverage,Scotland / Premier League Women,No usable full table located on source page,https://scangoal.com/league/premier-league-women-2
+Competition table coverage,Sierra Leone / Sierra Leone Premier League,16 displayed teams; season not stated,https://scangoal.com/league/sierra-leone-premier-league
+Competition table coverage,Singapore / Singapore Premier League 2,No usable full table located on source page,https://scangoal.com/league/singapore-premier-league-2
+Competition table coverage,Slovakia / Super Liga,12 displayed teams; season 2026/27,https://scangoal.com/league/sk-super-liga
+Competition table coverage,Slovakia / 2 Liga,16 displayed teams; season 2026/27,https://scangoal.com/league/sk-2-liga
+Competition table coverage,Senegal / Premier League,16 displayed teams; season not stated,https://scangoal.com/league/sn-premier-league
+Competition table coverage,Saudi Arabia / Cup,No usable full table located on source page,https://scangoal.com/league/sa-cup
+Competition table coverage,Serbia / Super Liga,14 displayed teams; season 2026/27,https://scangoal.com/league/rs-super-liga
+Competition table coverage,Slovenia / Prva Liga,10 displayed teams; season 2026/27,https://scangoal.com/league/si-prva-liga
+Competition table coverage,South Africa / Premier League,No usable full table located on source page,https://scangoal.com/league/za-premier-league
+Competition table coverage,Serbia / PRVA Liga,16 displayed teams; season 2026/27,https://scangoal.com/league/rs-prva-liga
+Competition table coverage,South Africa / South Africa Diski Challenge Reserves,No usable full table located on source page,https://scangoal.com/league/south-africa-diski-challenge-reserves
+Competition table coverage,Slovakia / 3 Liga,No usable full table located on source page,https://scangoal.com/league/sk-3-liga
+Competition table coverage,Slovenia / 2. SNL,16 displayed teams; season 2026/27,https://scangoal.com/league/2-snl
+Competition table coverage,South Africa / League Women,No usable full table located on source page,https://scangoal.com/league/za-league-women
+Competition table coverage,Serbia / U19 League,14 displayed teams; season 2026/27,https://scangoal.com/league/rs-u19-league
+Competition table coverage,South Africa / South Africa National Div 2,No usable full table located on source page,https://scangoal.com/league/south-africa-national-div-2
+Competition table coverage,Russia / Division 2,No usable full table located on source page,https://scangoal.com/league/ru-division-2
+Competition table coverage,Spain / Segunda,22 displayed teams; season 2026/27,https://scangoal.com/league/es-segunda
+Competition table coverage,Spain / Copa del Rey,No usable full table located on source page,https://scangoal.com/league/copa-del-rey
+Competition table coverage,Spain / Spain Primera Federacion Women,No usable full table located on source page,https://scangoal.com/league/spain-primera-federacion-women
+Competition table coverage,Seychelles / Seychelles Premier League,10 displayed teams; season not stated,https://scangoal.com/league/seychelles-premier-league
+Competition table coverage,Scotland / League Two,10 displayed teams; season not stated,https://scangoal.com/league/league-two
+Competition table coverage,Spain / Regional League,No usable full table located on source page,https://scangoal.com/league/es-regional-league
+Competition table coverage,Slovenia / Slovenia U19 League,16 displayed teams; season not stated,https://scangoal.com/league/slovenia-u19-league
+Competition table coverage,Spain / Spain Tercera Group 7,No usable full table located on source page,https://scangoal.com/league/spain-tercera-group-7
+Competition table coverage,Spain / Spain Primera Division RFEF,No usable full table located on source page,https://scangoal.com/league/spain-primera-division-rfef
+Competition table coverage,Slovenia / 3. SNL,No usable full table located on source page,https://scangoal.com/league/3-snl
+Competition table coverage,Suriname Topklasse / Suriname Major League,No usable full table located on source page,https://scangoal.com/league/suriname-major-league
+Competition table coverage,Spain / Spain Segunda Federacion Women,No usable full table located on source page,https://scangoal.com/league/spain-segunda-federacion-women
+Competition table coverage,Spain / Primera Women,16 displayed teams; season not stated,https://scangoal.com/league/primera-women
+Competition table coverage,South Korea / K-League,No usable full table located on source page,https://scangoal.com/league/k-league
+Competition table coverage,Sweden / Allsvenskan,No usable full table located on source page,https://scangoal.com/league/allsvenskan
+Competition table coverage,Spain / Spain Tercera Federacion Women,No usable full table located on source page,https://scangoal.com/league/spain-tercera-federacion-women
+Competition table coverage,Sweden / Division 1 North,19 displayed teams; season 2026,https://scangoal.com/league/division-1-north
+Competition table coverage,Swiss / Switzerland U19 Elite,No usable full table located on source page,https://scangoal.com/league/switzerland-u19-elite
+Competition table coverage,Spain / Spain Youth League,No usable full table located on source page,https://scangoal.com/league/spain-youth-league
+Competition table coverage,Taiwan / Taiwan Premier League,No usable full table located on source page,https://scangoal.com/league/taiwan-premier-league
+Competition table coverage,Swiss / Switzerland 2. Liga Interregional,No usable full table located on source page,https://scangoal.com/league/switzerland-2-liga-interregional
+Competition table coverage,Swiss / 1 Liga Classic,No usable full table located on source page,https://scangoal.com/league/1-liga-classic
+Competition table coverage,Swiss / 1 Liga Promotion,No usable full table located on source page,https://scangoal.com/league/1-liga-promotion
+Competition table coverage,Sweden / 1.div Sodra,16 displayed teams; season not stated,https://scangoal.com/league/1-div-sodra
+Competition table coverage,Tanzania / Tanzania Premier League,16 displayed teams; season 2026/27,https://scangoal.com/league/tanzania-premier-league
+Competition table coverage,Thailand / League Cup,No usable full table located on source page,https://scangoal.com/league/th-league-cup
+Competition table coverage,Spain / Tercera Division,306 displayed teams; season not stated,https://scangoal.com/league/tercera-division
+Competition table coverage,Thailand / Premier League,16 displayed teams; season not stated,https://scangoal.com/league/th-premier-league
+Competition table coverage,Thailand / FA Cup,No usable full table located on source page,https://scangoal.com/league/th-fa-cup
+Competition table coverage,South Korea / K-League 2,No usable full table located on source page,https://scangoal.com/league/k-league-2
+Competition table coverage,Tanzania / Tanzania First Division,No usable full table located on source page,https://scangoal.com/league/tanzania-first-division
+Competition table coverage,Tunisia / League 1,16 displayed teams; season not stated,https://scangoal.com/league/tn-league-1
+Competition table coverage,Thailand / Thailand U21 League,No usable full table located on source page,https://scangoal.com/league/thailand-u21-league
+Competition table coverage,Taiwan / Taiwan Mulan League Women,8 displayed teams; season not stated,https://scangoal.com/league/taiwan-mulan-league-women
+Competition table coverage,Turkey / 2 Lig,No usable full table located on source page,https://scangoal.com/league/2-lig
+Competition table coverage,Sweden / Superettan,No usable full table located on source page,https://scangoal.com/league/superettan
+Competition table coverage,Sweden / Division 2,No usable full table located on source page,https://scangoal.com/league/se-division-2
+Competition table coverage,Spain / SPAIN SEGUNDA DIVISION RFEF,No usable full table located on source page,https://scangoal.com/league/spain-segunda-division-rfef
+Competition table coverage,Sweden / Damallsvenskan Women,No usable full table located on source page,https://scangoal.com/league/damallsvenskan-women
+Competition table coverage,Turkey / U19 League,18 displayed teams; season 2026/27,https://scangoal.com/league/tr-u19-league
+Competition table coverage,Turkey / Cup,No usable full table located on source page,https://scangoal.com/league/tr-cup
+Competition table coverage,Thailand / Thailand Division 3 Cup,No usable full table located on source page,https://scangoal.com/league/thailand-division-3-cup
+Competition table coverage,UAE / Division 1,15 displayed teams; season 2026/27,https://scangoal.com/league/ae-division-1
+Competition table coverage,UAE / UAE Youth League U21,No usable full table located on source page,https://scangoal.com/league/uae-youth-league-u21
+Competition table coverage,Thailand / Division 2,18 displayed teams; season not stated,https://scangoal.com/league/th-division-2
+Competition table coverage,Swiss / Super League,12 displayed teams; season 2026/27,https://scangoal.com/league/ch-super-league
+Competition table coverage,Thailand / Division 3,No usable full table located on source page,https://scangoal.com/league/th-division-3
+Competition table coverage,UAE / UAE Second Division,No usable full table located on source page,https://scangoal.com/league/uae-second-division
+Competition table coverage,UAE / Cup,No usable full table located on source page,https://scangoal.com/league/ae-cup
+Competition table coverage,Turkey / Türkiye Womens League,No usable full table located on source page,https://scangoal.com/league/turkiye-womens-league
+Competition table coverage,Uganda / Premier League,18 displayed teams; season 2026/27,https://scangoal.com/league/ug-premier-league
+Competition table coverage,UAE / UAE Reserve League U23,14 displayed teams; season 2026/27,https://scangoal.com/league/uae-reserve-league-u23
+Competition table coverage,UAE / Premier League,14 displayed teams; season 2026/27,https://scangoal.com/league/ae-premier-league
+Competition table coverage,UEFA / Champions League Women,18 displayed teams; season not stated,https://scangoal.com/league/champions-league-women
+Competition table coverage,Tunisia / League 2,28 displayed teams; season not stated,https://scangoal.com/league/tn-league-2
+Competition table coverage,UEFA / UEFA Women's Europa Cup,No usable full table located on source page,https://scangoal.com/league/uefa-women-s-europa-cup
+Competition table coverage,Ukraine / Persha Liga,No usable full table located on source page,https://scangoal.com/league/persha-liga
+Competition table coverage,South Africa / Division 1,No usable full table located on source page,https://scangoal.com/league/za-division-1
+Competition table coverage,UAE / U19 League,No usable full table located on source page,https://scangoal.com/league/ae-u19-league
+Competition table coverage,Uruguay / Clausura,No usable full table located on source page,https://scangoal.com/league/uy-clausura
+Competition table coverage,Ukraine / Cup,No usable full table located on source page,https://scangoal.com/league/ua-cup
+Competition table coverage,Turkey / 1 Lig,20 displayed teams; season 2026/27,https://scangoal.com/league/1-lig
+Competition table coverage,UEFA / U19 Championship,No usable full table located on source page,https://scangoal.com/league/u19-championship
+Competition table coverage,Turkey / 3 Lig,No usable full table located on source page,https://scangoal.com/league/3-lig
+Competition table coverage,Uruguay / Segunda,No usable full table located on source page,https://scangoal.com/league/uy-segunda
+Competition table coverage,UEFA / Youth League,No usable full table located on source page,https://scangoal.com/league/youth-league
+Competition table coverage,UEFA / U21 Championships,No usable full table located on source page,https://scangoal.com/league/u21-championships
+Competition table coverage,US / USL Championship,No usable full table located on source page,https://scangoal.com/league/usl-championship
+Competition table coverage,US / USL League One,No usable full table located on source page,https://scangoal.com/league/usl-league-one
+Competition table coverage,Uzbekistan / Cup,No usable full table located on source page,https://scangoal.com/league/uz-cup
+Competition table coverage,Ukraine / Vyscha Liga,No usable full table located on source page,https://scangoal.com/league/vyscha-liga
+Competition table coverage,US / National Women's Soccer League,No usable full table located on source page,https://scangoal.com/league/national-women-s-soccer-league
+Competition table coverage,Uruguay / Reserve League,No usable full table located on source page,https://scangoal.com/league/uy-reserve-league
+Competition table coverage,Vietnam / V-League,14 displayed teams; season not stated,https://scangoal.com/league/v-league
+Competition table coverage,US / UPSL,No usable full table located on source page,https://scangoal.com/league/upsl
+Competition table coverage,Uzbekistan / 1st Division,No usable full table located on source page,https://scangoal.com/league/uz-1st-division
+Competition table coverage,Venezuela / Segunda Division,No usable full table located on source page,https://scangoal.com/league/ve-segunda-division
+Competition table coverage,Vietnam / V-League 2,No usable full table located on source page,https://scangoal.com/league/v-league-2
+Competition table coverage,UEFA / U19 Euro Championships Women,37 displayed teams; season not stated,https://scangoal.com/league/u19-euro-championships-women
+Competition table coverage,Venezuela / Cup,No usable full table located on source page,https://scangoal.com/league/ve-cup
+Competition table coverage,Uzbekistan / PFL,16 displayed teams; season 2026,https://scangoal.com/league/uz-pfl
+Competition table coverage,Vietnam / National Cup,No usable full table located on source page,https://scangoal.com/league/national-cup
+Competition table coverage,Swiss / Challenge,10 displayed teams; season 2026/27,https://scangoal.com/league/challenge
+Competition table coverage,Vietnam / U19 Championship,No usable full table located on source page,https://scangoal.com/league/vn-u19-championship
+Competition table coverage,Wales / Wales Cup,No usable full table located on source page,https://scangoal.com/league/wales-cup
+Competition table coverage,Uganda / Uganda Super League Women,No usable full table located on source page,https://scangoal.com/league/uganda-super-league-women
+Competition table coverage,Wales / Premier League,16 displayed teams; season not stated,https://scangoal.com/league/premier-league-5
+Competition table coverage,US / USA USL Super League Women,No usable full table located on source page,https://scangoal.com/league/usa-usl-super-league-women
+Competition table coverage,Ukraine / Druha Liga,No usable full table located on source page,https://scangoal.com/league/druha-liga
+Competition table coverage,Wales / Championship,32 displayed teams; season not stated,https://scangoal.com/league/championship-4
+Competition table coverage,Zanzibar / Zanzibar Premier League,No usable full table located on source page,https://scangoal.com/league/zanzibar-premier-league
+Competition table coverage,World / FIFA World Intercontinental Cup,No usable full table located on source page,https://scangoal.com/league/fifa-world-intercontinental-cup
+Competition table coverage,World / CFU Caribbean Cup,No usable full table located on source page,https://scangoal.com/league/cfu-caribbean-cup
+Competition table coverage,Uruguay / Uruguay Cup,No usable full table located on source page,https://scangoal.com/league/uruguay-cup
+Competition table coverage,Spain / La Liga 2026/27,No usable full table located on source page,https://scangoal.com/league/la-liga
+Competition table coverage,Italy / Serie A 2026/27,20 displayed teams; season 2026/27,https://scangoal.com/league/serie-a
+Competition table coverage,Zambia / Super League,20 displayed teams; season not stated,https://scangoal.com/league/zm-super-league
+Competition table coverage,England / Premier League 2026/27,20 displayed teams; season not stated,https://scangoal.com/league/premier-league
+Competition table coverage,Russia / Russian Premier League 2026/27,16 displayed teams; season 2026/27,https://scangoal.com/league/rpl
+Competition table coverage,Europe / UEFA Champions League 2026/27,36 displayed teams; season 2026/27,https://scangoal.com/league/champions-league
+Competition table coverage,France / Ligue 1 2026/27,18 displayed teams; season 2026/27,https://scangoal.com/league/ligue-1
+Competition table coverage,Saudi Arabia / Saudi Pro League 2026/27,18 displayed teams; season 2026/27,https://scangoal.com/league/saudi-pro-league
+Competition table coverage,International / Club Friendlies,No usable full table located on source page,https://scangoal.com/league/friendlies
+Competition table coverage,Germany / Bundesliga 2026/27,18 displayed teams; season not stated,https://scangoal.com/league/bundesliga
+Competition table coverage,Venezuela / Primera Division,No usable full table located on source page,https://scangoal.com/league/ve-primera-division
+Competition table coverage,Poland / 3. Liga,No usable full table located on source page,https://scangoal.com/league/pl-3-liga
+Competition table coverage,Romania / Liga 2,22 displayed teams; season 2026/27,https://scangoal.com/league/ro-liga-2
+Competition table coverage,Slovakia / Youth League,14 displayed teams; season 2026/27,https://scangoal.com/league/sk-youth-league
+Competition table coverage,Europe / UEFA Conference League,36 displayed teams; season not stated,https://scangoal.com/league/conference-league
+Competition table coverage,Turkey / Turkish Süper Lig 2026/27,18 displayed teams; season 2026/27,https://scangoal.com/league/super-lig
+Competition table coverage,South America / Copa Libertadores,No usable full table located on source page,https://scangoal.com/league/libertadores
+Competition table coverage,Netherlands / Eredivisie 2026/27,18 displayed teams; season 2026/27,https://scangoal.com/league/eredivisie
+Competition table coverage,Portugal / Primeira Liga 2026/27,18 displayed teams; season 2026/27,https://scangoal.com/league/primeira-liga
+Competition table coverage,USA / Major League Soccer,No usable full table located on source page,https://scangoal.com/league/mls
+Competition table coverage,Europe / UEFA Europa League,36 displayed teams; season not stated,https://scangoal.com/league/europa-league
+Competition table coverage,South America / Copa Sudamericana,No usable full table located on source page,https://scangoal.com/league/copa-sudamericana
+Competition table coverage,South America / Copa America,No usable full table located on source page,https://scangoal.com/league/copa-america
+Competition table coverage,Europe / Nations League,No usable full table located on source page,https://scangoal.com/league/nations-league
+Competition table coverage,England / EFL Championship 2026/27,24 displayed teams; season 2026/27,https://scangoal.com/league/championship
+Earlier snapshot coverage,England / Premier League,Collected; 20 teams; Last Result: 30-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=1
+Earlier snapshot coverage,France / French National League,Collected; 18 teams; Last Result: 12-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=287
+Earlier snapshot coverage,Ireland / Irish First Division,Collected; 10 teams; Last Result: 01-Nov-2026,https://thefishy.co.uk/leaguetable.php?table=352
+Earlier snapshot coverage,England / Northern Premier League,Collected; 22 teams; Last Result: 29-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=269
+Earlier snapshot coverage,England / U18 Premier League North,Collected; 15 teams; Last Result: 19-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=101
+Earlier snapshot coverage,England / Southern Div 1 Central League,Collected; 22 teams; Last Updated: 12-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=281
+Earlier snapshot coverage,England / National League South,Collected; 24 teams; Last Result: 28-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=21
+Earlier snapshot coverage,Scotland / Scottish League Two,Collected; 10 teams; Last Result: 26-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=13
+Earlier snapshot coverage,England / Championship League,Collected; 24 teams; Last Result: 29-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=2
+Earlier snapshot coverage,Scotland / Highland League,Collected; 18 teams; Last Result: 28-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=272
+Earlier snapshot coverage,England / National League North,Collected; 24 teams; Last Result: 29-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=22
+Earlier snapshot coverage,England / Premier League 2,Collected; 31 teams; Last Result: 21-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=103
+Earlier snapshot coverage,England / Isthmian League South East League,Collected; 22 teams; Last Updated: 12-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=280
+Earlier snapshot coverage,Germany / German 3. Liga,Collected; 20 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=258
+Earlier snapshot coverage,Northern Ireland / NIFL Championship,Collected; 16 teams; Last Result: 27-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=331
+Earlier snapshot coverage,England / Women's Super League,Collected; 14 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=335
+Earlier snapshot coverage,Germany / German Frauen Bundesliga,Collected; 14 teams; Last Result: 21-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=363
+Earlier snapshot coverage,Italy / Italian Serie A,Collected; 20 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=33
+Earlier snapshot coverage,England / Southern Div 1 South League,Collected; 22 teams; Last Updated: 12-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=282
+Earlier snapshot coverage,Scotland / Scottish League One,Collected; 10 teams; Last Result: 26-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=12
+Earlier snapshot coverage,Northern Ireland / NIFL Premiership,Collected; 12 teams; Last Result: 30-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=266
+Earlier snapshot coverage,Austria / Austria 2. Liga,Collected; 16 teams; Last Result: 13-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=396
+Earlier snapshot coverage,Germany / German Bundesliga,Collected; 18 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=32
+Earlier snapshot coverage,"Italy / Italian Serie C, Group C",Collected; 20 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=290
+Earlier snapshot coverage,"Italy / Italian Serie C, Group A",Collected; 20 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=288
+Earlier snapshot coverage,"England / Premier League 2, Division 2",Excluded: latest source season predates 2025; 0 teams; ,https://thefishy.co.uk/leaguetable.php?table=104
+Earlier snapshot coverage,England / League One,Collected; 24 teams; Last Result: 29-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=3
+Earlier snapshot coverage,England / Northern Div 1 West League,Collected; 22 teams; Last Updated: 12-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=277
+Earlier snapshot coverage,France / French Ligue 1,Collected; 18 teams; Last Result: 13-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=34
+Earlier snapshot coverage,Scotland / SWPL 1,Collected; 10 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=342
+Earlier snapshot coverage,Ireland / Irish Premier Division,Collected; 10 teams; Last Result: 07-Nov-2026,https://thefishy.co.uk/leaguetable.php?table=75
+Earlier snapshot coverage,France / French Women Premiere Ligue,Collected; 12 teams; Last Result: 19-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=382
+Earlier snapshot coverage,Scotland / Lowland League,Collected; 33 teams; Last Updated: 29-Oct-2026,https://thefishy.co.uk/leaguetable.php?table=273
+Earlier snapshot coverage,England / Isthmian Premier League,Collected; 22 teams; Last Result: 28-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=267
+Earlier snapshot coverage,"Italy / Italian Serie C, Group B",Collected; 20 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=289
+Earlier snapshot coverage,England / Southern Premier Central League,Collected; 22 teams; Last Result: 28-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=268
+Earlier snapshot coverage,France / French Ligue 2,Collected; 18 teams; Last Result: 14-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=84
+Earlier snapshot coverage,England / Women's Super League 2,Collected; 12 teams; Last Result: 21-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=336
+Earlier snapshot coverage,Italy / Italian Serie B,Collected; 20 teams; Last Result: 27-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=83
+Earlier snapshot coverage,Spain / Spanish Segunda,Collected; 22 teams; Last Result: 21-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=81
+Earlier snapshot coverage,Wales / Cymru North,Collected; 16 teams; Last Result: 26-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=332
+Earlier snapshot coverage,Wales / Welsh Premier League,Collected; 16 teams; Last Result: 26-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=291
+Earlier snapshot coverage,Spain / Spanish Primera Federacion,Collected; 20 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=329
+Earlier snapshot coverage,Scotland / Scottish Premiership,Collected; 12 teams; Last Result: 30-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=10
+Earlier snapshot coverage,England / Isthmian League North League,Collected; 22 teams; Last Updated: 12-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=278
+Earlier snapshot coverage,Spain / Spanish La Liga F,Collected; 16 teams; Last Result: 16-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=386
+Earlier snapshot coverage,Germany / German 2. Bundesliga,Collected; 18 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=82
+Earlier snapshot coverage,England / Northern Div 1 East League,Collected; 22 teams; Last Updated: 12-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=276
+Earlier snapshot coverage,England / National League,Collected; 24 teams; Last Result: 29-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=5
+Earlier snapshot coverage,Wales / Cymru South,Collected; 16 teams; Last Result: 27-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=333
+Earlier snapshot coverage,United States and Canada / MLS,Collected; 30 teams; Last Result: 19-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=30
+Earlier snapshot coverage,England / Northern Div 1 Midlands League,Collected; 22 teams; Last Updated: 12-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=338
+Earlier snapshot coverage,England / Isthmian League South Central League,Collected; 22 teams; Last Updated: 12-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=279
+Earlier snapshot coverage,Belgium / Belgian Challenger Pro League,Collected; 15 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=306
+Earlier snapshot coverage,Spain / Spanish La Liga,Collected; 20 teams; Last Result: 21-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=31
+Earlier snapshot coverage,England / Southern Premier South League,Collected; 22 teams; Last Result: 28-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=275
+Earlier snapshot coverage,Italy / Italian Serie A Women,Collected; 12 teams; Last Result: 13-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=345
+Earlier snapshot coverage,Brazil / Brazil Serie A,Collected; 20 teams; Last Result: 03-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=76
+Earlier snapshot coverage,England / League Two,Collected; 24 teams; Last Result: 29-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=4
+Earlier snapshot coverage,Austria / Austria Bundesliga,Collected; 12 teams; Last Result: 13-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=87
+Earlier snapshot coverage,Scotland / Scottish Championship,Collected; 10 teams; Last Result: 26-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=11
+Earlier snapshot coverage,Portugal / Portuguese Liga 2,Collected; 18 teams; Last Result: 30-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=94
+Earlier snapshot coverage,Croatia / Croatian League,Collected; 10 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=307
+Earlier snapshot coverage,Belgium / Belgian Pro League,Collected; 18 teams; Last Result: 27-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=35
+Earlier snapshot coverage,Netherlands / Dutch Eredivisie League,Collected; 18 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=36
+Earlier snapshot coverage,England / U18 Premier League South,Collected; 16 teams; Last Result: 19-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=102
+Earlier snapshot coverage,Netherlands / Dutch Eerste Divisie League,Collected; 20 teams; Last Result: 19-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=313
+Earlier snapshot coverage,Netherlands / Dutch Eredivisie Women League,Collected; 10 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=348
+Earlier snapshot coverage,Portugal / Portuguese Primeira Liga League,Collected; 18 teams; Last Result: 30-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=37
+Earlier snapshot coverage,Switzerland / Swiss Challenge League,Collected; 10 teams; Last Result: 19-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=395
+Earlier snapshot coverage,Switzerland / Swiss Super League,Collected; 12 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=38
+Earlier snapshot coverage,Kosovo / Kosovo Superleague,Collected; 10 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=351
+Earlier snapshot coverage,Hungary / Hungarian League,Collected; 12 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=303
+Earlier snapshot coverage,Slovenia / Slovenian PrvaLiga,Collected; 10 teams; Last Result: 06-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=309
+Earlier snapshot coverage,Belarus / Belarusian Premier League,Collected; 16 teams; Last Result: 05-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=302
+Earlier snapshot coverage,Poland / Polish Ekstraklasa League,Collected; 18 teams; Last Result: 17-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=88
+Earlier snapshot coverage,Czech Republic / Czech 1 Liga,Collected; 16 teams; Last Result: 14-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=86
+Earlier snapshot coverage,Cyprus / Cypriot First Division,Collected; 14 teams; Last Result: 21-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=324
+Earlier snapshot coverage,Denmark / Danish Superliga,Collected; 12 teams; Last Result: 07-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=61
+Earlier snapshot coverage,Bulgaria / Bulgarian First League,Collected; 14 teams; Last Result: 07-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=339
+Earlier snapshot coverage,Kenya / Kenyan Premier League,Collected; 18 teams; Last Result: 21-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=283
+Earlier snapshot coverage,Greece / Greek Super League,Collected; 14 teams; Last Result: 23-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=85
+Earlier snapshot coverage,Belgium / Belgian Super League Women,Collected; 8 teams; Last Result: 19-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=350
+Earlier snapshot coverage,Russia / Russian First League,Collected; 18 teams; Last Result: 06-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=314
+Earlier snapshot coverage,Turkey / Turkish Super League,Collected; 18 teams; Last Result: 21-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=79
+Earlier snapshot coverage,Mexico / Mexican Liga MX,Collected; 18 teams; Last Result: 11-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=77
+Earlier snapshot coverage,Sweden / Swedish Allsvenskan League,Collected; 16 teams; Last Result: 06-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=64
+Earlier snapshot coverage,Paraguay / Paraguayan Primera,Collected; earlier phases excluded; 12 teams; Last Result: 05-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=357
+Earlier snapshot coverage,Australia / Australia A-League,Collected; 12 teams; Last Result: 30-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=74
+Earlier snapshot coverage,Brazil / Brazil Serie B,Collected; 20 teams; Last Result: 28-Nov-2026,https://thefishy.co.uk/leaguetable.php?table=308
+Earlier snapshot coverage,Serbia / Serbian Super Liga,Collected; 14 teams; Last Result: 10-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=305
+Earlier snapshot coverage,United States / USL League One,Collected; 17 teams; Last Result: 15-Nov-2026,https://thefishy.co.uk/leaguetable.php?table=301
+Earlier snapshot coverage,Romania / Romanian Liga I,Collected; 16 teams; Last Result: 21-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=240
+Earlier snapshot coverage,Moldova / Moldovan Super Liga,Collected; 8 teams; Last Result: 05-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=330
+Earlier snapshot coverage,Israel / Israeli Premier League,Collected; 14 teams; Last Result: 30-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=326
+Earlier snapshot coverage,Finland / Finnish Veikkausliiga League,Collected; earlier phases excluded; 12 teams; Last Result: 08-Nov-2026,https://thefishy.co.uk/leaguetable.php?table=62
+Earlier snapshot coverage,Poland / Polish I Liga,Collected; 18 teams; Last Result: 14-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=286
+Earlier snapshot coverage,New Zealand / New Zealand National League Northern,Collected; 12 teams; Last Result: 30-Aug-2026,https://thefishy.co.uk/leaguetable.php?table=373
+Earlier snapshot coverage,Ukraine / Ukrainian Premier League,Collected; 16 teams; Last Result: 14-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=96
+Earlier snapshot coverage,China / China Super League,Collected; 16 teams; Last Result: 08-Nov-2026,https://thefishy.co.uk/leaguetable.php?table=72
+Earlier snapshot coverage,Norway / Norwegian First Division League,Collected; 16 teams; Last Result: 28-Nov-2026,https://thefishy.co.uk/leaguetable.php?table=399
+Earlier snapshot coverage,North Macedonia / North Macedonia First League,Collected; 10 teams; Last Result: 13-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=325
+Earlier snapshot coverage,Bolivia / Bolivia Primera Division,Collected; 16 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=366
+Earlier snapshot coverage,Ecuador / Ecuador Serie A,Collected; earlier phases excluded; 16 teams; Last Result: 13-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=359
+Earlier snapshot coverage,Israel / Israeli Liga Leumit,Collected; 16 teams; Last Result: 21-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=370
+Earlier snapshot coverage,Japan / Japan J2-League,Collected; 20 teams; Last Result: 13-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=311
+Earlier snapshot coverage,United States / NWSL Women,Collected; 16 teams; Last Result: 22-Nov-2026,https://thefishy.co.uk/leaguetable.php?table=343
+Earlier snapshot coverage,Brazil / Brazil Serie A Women,Collected; 18 teams; Last Result: 03-Oct-2026,https://thefishy.co.uk/leaguetable.php?table=349
+Earlier snapshot coverage,United States / USL Championship,Collected; 25 teams; Last Result: 21-Nov-2026,https://thefishy.co.uk/leaguetable.php?table=296
+Earlier snapshot coverage,Colombia / Colombia Primera A,Unexpected position sequence; not included; 0 teams; ,https://thefishy.co.uk/leaguetable.php?table=358
+Earlier snapshot coverage,Romania / Romanian Liga II,Collected; 22 teams; Last Result: 15-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=393
+Earlier snapshot coverage,Indonesia / Indonesian Liga 1,Collected; 18 teams; Last Result: 28-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=294
+Earlier snapshot coverage,Qatar / Qatar Stars League,Collected; 12 teams; Last Result: 05-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=347
+Earlier snapshot coverage,Saudi Arabia / Saudi Arabia Pro League,Collected; 18 teams; Last Result: 21-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=346
+Earlier snapshot coverage,Uruguay / Uruguay Primera,Collected; earlier phases excluded; 16 teams; Last Result: 06-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=360
+Earlier snapshot coverage,United States / USL League Two,Collected; 158 teams; Last Result: 02-Aug-2026,https://thefishy.co.uk/leaguetable.php?table=334
+Earlier snapshot coverage,Uganda / Uganda Premier League,Collected; 18 teams; Last Result: 30-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=274
+Earlier snapshot coverage,Egypt / Egypt Premier League,Collected; 20 teams; Last Result: 29-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=381
+Earlier snapshot coverage,Argentina / Argentine Liga Profesional,Collected; earlier phases excluded; 60 teams; Last Result: 12-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=78
+Earlier snapshot coverage,Ghana / Ghana Premier League,Collected; 18 teams; Last Result: 27-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=293
+Earlier snapshot coverage,Slovakia / Slovakia First,Collected; 12 teams; Last Result: 13-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=310
+Earlier snapshot coverage,China / China League One,Collected; 16 teams; Last Result: 22-Nov-2026,https://thefishy.co.uk/leaguetable.php?table=323
+Earlier snapshot coverage,Chile / Chilean Primera,Collected; 16 teams; Last Result: 14-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=304
+Earlier snapshot coverage,India / Indian Super League,Collected; 13 teams; Last Result: 22-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=89
+Earlier snapshot coverage,Norway / Norwegian Eliteserien League,Collected; 16 teams; Last Result: 17-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=63
+Earlier snapshot coverage,Malawi / Malawi Super League,Collected; 16 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=355
+Earlier snapshot coverage,Russia / Russian Premier Division,Collected; 16 teams; Last Result: 06-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=73
+Earlier snapshot coverage,South Africa / South Africa Premier League,Collected; 16 teams; Last Result: 20-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=271
+Earlier snapshot coverage,Slovakia / South Korea K-League,Collected; 12 teams; Last Result: 12-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=284
+Earlier snapshot coverage,Japan / Japan J1-League,Collected; 20 teams; Last Result: 19-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=71
+Earlier snapshot coverage,Angola / Angola Girabola,Collected; 16 teams; Last Result: 23-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=361
+Earlier snapshot coverage,Nigeria / Nigeria Premier League,Collected; 20 teams; Last Result: 28-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=285
+Earlier snapshot coverage,Slovakia / South Korea K-League 2,Collected; 17 teams; Last Result: 05-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=341
+Earlier snapshot coverage,Iran / Persian Gulf Pro League,Collected; 18 teams; Last Result: 29-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=365
+Earlier snapshot coverage,Tunisia / Tunisia Ligue 1,Collected; 16 teams; Last Result: 27-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=362
+Earlier snapshot coverage,Morocco / Moroccan Botola Pro,Collected; 16 teams; Last Result: 30-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=356
+Earlier snapshot coverage,Japan / Japan J3-League,Collected; 20 teams; Last Result: 13-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=321
+Earlier snapshot coverage,Pakistan / Pakistan Premier League,Excluded: latest source season predates 2025; 0 teams; ,https://thefishy.co.uk/leaguetable.php?table=295
+Earlier snapshot coverage,Australia / Australia NPL Northern NSW,Collected; 12 teams; Last Result: 13-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=317
+Earlier snapshot coverage,Australia / Australia NPL NSW,Collected; 16 teams; Last Result: 13-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=316
+Earlier snapshot coverage,Australia / Australia NPL Capital Territory,Collected; 11 teams; Last Result: 13-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=364
+Earlier snapshot coverage,Tanzania / Tanzania Premier League,Collected; 16 teams; Last Result: 30-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=312
+Earlier snapshot coverage,Australia / Australia NPL Queensland,Collected; 12 teams; Last Result: 12-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=319
+Earlier snapshot coverage,Australia / Australia NPL Western,Collected; 12 teams; Last Result: 19-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=327
+Earlier snapshot coverage,Australia / Australia NPL Tasmania,Collected; 10 teams; Last Result: 05-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=328
+Earlier snapshot coverage,New Zealand / New Zealand National League,Collected; 11 teams; Last Result: 13-Dec-2026,https://thefishy.co.uk/leaguetable.php?table=376
+Earlier snapshot coverage,Australia / Australia NPL Victoria,Collected; 14 teams; Last Result: 19-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=320
+Earlier snapshot coverage,Australia / Australia NPL South,Collected; 12 teams; Last Result: 11-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=322
+Earlier snapshot coverage,New Zealand / New Zealand National League Southern,Collected; 10 teams; Last Result: 13-Sep-2026,https://thefishy.co.uk/leaguetable.php?table=375
+Earlier snapshot coverage,New Zealand / New Zealand National League Central,Collected; 10 teams; Last Result: 30-Aug-2026,https://thefishy.co.uk/leaguetable.php?table=374
+Fixture without comparable positions,scan:4630846,Tijuana v Juarez; Not matched,https://scangoal.com/match/tijuana-vs-juarez-20261230
+Fixture without comparable positions,scan:4631031,MS Tirat HaCarmel v Hapoel Daliyat Al Karmel; Not matched,https://scangoal.com/match/ms-tirat-hacarmel-vs-hapoel-daliyat-al-karmel-20261230
+Fixture without comparable positions,scan:4631035,UE Tona v Girona B; Not matched,https://scangoal.com/match/ue-tona-vs-girona-b-20261230
+Fixture without comparable positions,scan:4631102,Centro Sportivo Alagoano v America FC Propria; Not matched,https://scangoal.com/match/centro-sportivo-alagoano-vs-america-fc-propria-20261230
+Fixture without comparable positions,scan:4631354,Anapolis FC v Ceilandia; Not matched,https://scangoal.com/match/anapolis-fc-vs-ceilandia-20261230
+Fixture without comparable positions,scan:4631157,America Rn v Serra Branca; Not matched,https://scangoal.com/match/america-rn-vs-serra-branca-20261230
+Fixture without comparable positions,scan:4631147,Sampaio Correa v Maranhao; Not matched,https://scangoal.com/match/sampaio-correa-vs-maranhao-20261230
+Fixture without comparable positions,scan:4631081,Hendon v Hayes and Yeading; Not matched,https://scangoal.com/match/hendon-vs-hayes-and-yeading-20261230
+Fixture without comparable positions,scan:4631164,Estrela do Norte v Desportiva Ferroviaria; Not matched,https://scangoal.com/match/estrela-do-norte-vs-desportiva-ferroviaria-20261231
+Fixture without comparable positions,scan:4631117,Ypiranga Rs v Sao Luiz; Not matched,https://scangoal.com/match/ypiranga-rs-vs-sao-luiz-20261231
+Fixture without comparable positions,scan:4631076,ABC RN v Campinense; Not matched,https://scangoal.com/match/abc-rn-vs-campinense-20261231
+Fixture without comparable positions,scan:4631078,Agremiacao Sportiva Arapiraquense v AA Guarany; Not matched,https://scangoal.com/match/agremiacao-sportiva-arapiraquense-vs-aa-guarany-20261231
+Fixture without comparable positions,scan:4631091,Clube Sociedade Esportiva v Cruzeiro Arapiraca; Not matched,https://scangoal.com/match/clube-sociedade-esportiva-vs-cruzeiro-arapiraca-20261231
+Fixture without comparable positions,scan:4631336,Bidhannagar MSA U21 v Punjab FC U21; Not matched,https://scangoal.com/match/bidhannagar-msa-u21-vs-punjab-fc-u21-20261231
+Fixture without comparable positions,scan:4631432,Estrela Humpata v Patriota; Not matched,https://scangoal.com/match/estrela-humpata-vs-patriota-20261231
+Fixture without comparable positions,scan:4631360,Garhwal Heroes v Hindustan Eagles; Not matched,https://scangoal.com/match/garhwal-heroes-vs-hindustan-eagles-20261231
+Fixture without comparable positions,scan:4631424,Kirkos FC Women v Kedus Giorgis Women; Not matched,https://scangoal.com/match/kirkos-fc-women-vs-kedus-giorgis-women-20261231
+Fixture without comparable positions,scan:4631172,FC Felgueiras 1932 v Estrela Amadora; Not matched,https://scangoal.com/match/fc-felgueiras-1932-vs-estrela-amadora-20261231
+Fixture without comparable positions,scan:4631416,YASA Women v Choma Warriors Academy Women; Not matched,https://scangoal.com/match/yasa-women-vs-choma-warriors-academy-women-20261231
+Fixture without comparable positions,scan:4631367,Iraq U20 v Iran U20; Not matched,https://scangoal.com/match/iraq-u20-vs-iran-u20-20261231
+Fixture without comparable positions,scan:4631018,El Zamalek v ENPPI; Not matched,https://scangoal.com/match/el-zamalek-vs-enppi-20261231
+Fixture without comparable positions,scan:4631017,Pyramids v National Bank of Egypt; Not matched,https://scangoal.com/match/pyramids-vs-national-bank-of-egypt-20261231
+Fixture without comparable positions,scan:4631192,Al-Baqa a Reserves v Shabab Al Ordon U21; Not matched,https://scangoal.com/match/al-baqa-a-reserves-vs-shabab-al-ordon-u21-20261231
+Fixture without comparable positions,scan:4631410,ZISD Women v Luyando Foundation FC Women; Not matched,https://scangoal.com/match/zisd-women-vs-luyando-foundation-fc-women-20261231
+Fixture without comparable positions,scan:4631406,KOZAF v Etoile Filante Ouagadougou; Not matched,https://scangoal.com/match/kozaf-vs-etoile-filante-ouagadougou-20261231
+Fixture without comparable positions,scan:4631413,Leopard St Camille v Sahel FC Senegal; Not matched,https://scangoal.com/match/leopard-st-camille-vs-sahel-fc-senegal-20261231
+Fixture without comparable positions,scan:4631193,Al Faisaly Amman U21 v AL Salt Reserves; Not matched,https://scangoal.com/match/al-faisaly-amman-u21-vs-al-salt-reserves-20261231
+Fixture without comparable positions,scan:4631427,AS Real Women v Tigresses Women; Not matched,https://scangoal.com/match/as-real-women-vs-tigresses-women-20261231
+Fixture without comparable positions,scan:4631388,Hapoel Segev Shalom v Fc Shikun Hamizrah; Not matched,https://scangoal.com/match/hapoel-segev-shalom-vs-fc-shikun-hamizrah-20261231
+Fixture without comparable positions,scan:4631204,MS Hapoel Lod v Maccabi Amishav Petah Tikva; Not matched,https://scangoal.com/match/ms-hapoel-lod-vs-maccabi-amishav-petah-tikva-20261231
+Fixture without comparable positions,scan:4631405,Mlandege v Mashujaa FC; Not matched,https://scangoal.com/match/mlandege-vs-mashujaa-fc-20261231
+Fixture without comparable positions,scan:4631389,Maccabi Ashkelon v Ramla; Not matched,https://scangoal.com/match/maccabi-ashkelon-vs-ramla-20261231
+Fixture without complete rates,scan:4631016,Unisport FC de Bafang v Colombe du Dja et Lobo; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630846,Tijuana v Juarez; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630803,Hapoel Ramat Gan v Hapoel Tel Aviv; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631031,MS Tirat HaCarmel v Hapoel Daliyat Al Karmel; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630982,WAC Casablanca v FAR Rabat; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630688,Benfica B v Sporting B; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630687,Feirense v Tondela; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631035,UE Tona v Girona B; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631102,Centro Sportivo Alagoano v America FC Propria; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631354,Anapolis FC v Ceilandia; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630805,Maccabi Tel Aviv v Hapoel Beer Sheva; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630950,Belouizdad v Constantine; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631157,America Rn v Serra Branca; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631147,Sampaio Correa v Maranhao; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630983,CD Bezana v Castro; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630788,Coventry v Brentford; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630811,Crystal Palace v Bournemouth; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630810,Fulham v Arsenal; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630801,Manchester United v Sunderland; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630796,Newcastle United v Nottingham Forest; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631081,Hendon v Hayes and Yeading; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630815,Carrick Rangers v Glentoran; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630691,Aberdeen v Motherwell; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631207,Cumbernauld Colts v Albion Rovers; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630693,Dundee United v Celtic; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630814,Hibernian v St Mirren; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630694,Kilmarnock v Falkirk; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630692,Rangers v Dundee; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630813,St Johnstone v Hearts; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631154,ASC Police v FC Nouadhibou; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631004,Dunbeholden v Montego Bay United; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631195,Humble Lions v Treasure Beach FC; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630977,Difaa El Jadida v Maghreb Fes; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630976,RSB Berkane v FUS Rabat; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630698,Aston Villa v Liverpool; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630789,Ipswich v Chelsea; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630697,Estoril v Alverca; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630699,Lusitania Lourosa v Leiria; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631164,Estrela do Norte v Desportiva Ferroviaria; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631117,Ypiranga Rs v Sao Luiz; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631076,ABC RN v Campinense; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631078,Agremiacao Sportiva Arapiraquense v AA Guarany; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631091,Clube Sociedade Esportiva v Cruzeiro Arapiraca; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631123,Waterhouse FC v Chapelton Maroons FC; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630867,CS Cartagines v Deportivo Saprissa; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631336,Bidhannagar MSA U21 v Punjab FC U21; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631432,Estrela Humpata v Patriota; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4630798,Central Coast Mariners FC Women v Melbourne City Women; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631422,Batu Ketema v Menge Belashangul; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631360,Garhwal Heroes v Hindustan Eagles; No pre-match estimate: kickoff elapsed or status not scheduled,
+Fixture without complete rates,scan:4631416,YASA Women v Choma Warriors Academy Women; Historical sample unavailable or could not be validated,
+Fixture without complete rates,scan:4631367,Iraq U20 v Iran U20; Historical sample unavailable or could not be validated,
+Fixture without complete rates,scan:4631410,ZISD Women v Luyando Foundation FC Women; Historical sample unavailable or could not be validated,
+Fixture without complete rates,live:1915935,Khaleej Sart v Al-Tahaddi; No exact competition source linked,
+Fixture without complete rates,scan:4631406,KOZAF v Etoile Filante Ouagadougou; Historical sample unavailable or could not be validated,
+Fixture without complete rates,scan:4631413,Leopard St Camille v Sahel FC Senegal; Historical sample unavailable or could not be validated,
+Fixture without complete rates,live:1915920,Al-Shomooa v Assabah SC; No exact competition source linked,
+Fixture without complete rates,live:1915927,Al-Hilal v Al Ahli Benghazi; No exact competition source linked,
+Fixture without complete rates,scan:4631427,AS Real Women v Tigresses Women; Historical sample unavailable or could not be validated,
+Fixture without complete rates,scan:4631405,Mlandege v Mashujaa FC; Historical sample unavailable or could not be validated,
